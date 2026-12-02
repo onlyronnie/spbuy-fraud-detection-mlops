@@ -1,0 +1,26 @@
+{
+  "logged_at": "20261126T134608Z",
+  "tracking_uri": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com",
+  "experiment_name": "spbuy-titus-models",
+  "experiment_id": "7",
+  "run_id": "ac0fd3ca2e4a4bcb8c89a76dfe066e89",
+  "run_url": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com/#/experiments/7/runs/ac0fd3ca2e4a4bcb8c89a76dfe066e89",
+  "model_uri": "models:/m-a8ce9b7fe809420a99282e2fde657804",
+  "model_artifact": "v2_files/titus_v2.joblib",
+  "model_sha256": "126a6f959e7238c0e0d9e8323b6ea090354d730d9a3fce9e5111f7f77a53d6ee",
+  "training_code_sha256": "9d0ee5126906c637f4e73eae7e802127a2e48507d7d7a545ef62a544762e63af",
+  "selection_metrics": {
+    "precision": 0.2897167953960321,
+    "recall": 0.6054947141862379,
+    "f1": 0.39191182496107513,
+    "pr_auc": 0.3586497296323789,
+    "flagged_rate": 0.23244434431192532,
+    "true_negatives": 102787,
+    "false_positives": 23450,
+    "false_negatives": 6232,
+    "true_positives": 9565
+  },
+  "threshold": 0.14131890771843422,
+  "registered_model": null,
+  "note": "not registered; registry is PBI-22 for the top two"
+}

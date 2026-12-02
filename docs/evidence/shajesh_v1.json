@@ -1,0 +1,126 @@
+{
+  "observed_at_utc": "2026-11-25T12:36:19.748563+00:00",
+  "candidate_status": "current V1 candidate for teammate review; prior candidate evidence retained",
+  "model_version": "shajesh-tree-v1",
+  "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "source_sha256": {
+    "customers": "501c06997d496e127d3e1b2c28d34b47dfe0dcf124f90abf83de60867f557c7e",
+    "orders": "934d9143861feac2c00aaa9bf782418e52959d13cfa7fd47b67ebf79f10e67f8",
+    "labels": "cde4cc62977ba48f4402a8bac756518fceb5e899cdbeb420a773936d376d5ce4"
+  },
+  "training_source_commit": "4196d90f7389dd3fca231890f0955e4a3a1f8d4b",
+  "parameters": {
+    "algorithm": "DecisionTreeClassifier",
+    "criterion": "gini",
+    "max_depth": 6,
+    "min_samples_leaf": 200,
+    "min_samples_split": 400,
+    "class_weight": "balanced",
+    "seed": 42,
+    "threshold": 0.6236695006325459,
+    "threshold_source": "training_grouped_out_of_fold",
+    "cv_folds": 5,
+    "features": [
+      "log_order_value",
+      "order_value_per_item",
+      "payment_method",
+      "collect_type",
+      "country_code"
+    ],
+    "cv_strategy": "GroupKFold(shuffle=True); both classes verified per fold",
+    "selection_reference": "base_selection_val_v1",
+    "protocol_version": "base-evaluation-v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "reference_dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+    "sklearn_version": "1.9.1"
+  },
+  "metrics": {
+    "precision": 0.2772053279718522,
+    "recall": 0.6284104576818383,
+    "f1": 0.3847077972407379,
+    "true_negatives": 100353,
+    "false_positives": 25884,
+    "false_negatives": 5870,
+    "true_positives": 9927
+  },
+  "training_oof_metrics": {
+    "precision": 0.27988873987979934,
+    "recall": 0.6170608848007009,
+    "f1": 0.3851016572697762,
+    "true_negatives": 476446,
+    "false_positives": 115984,
+    "false_negatives": 27976,
+    "true_positives": 45080
+  },
+  "training_rows": 665486,
+  "selection_rows": 142034,
+  "fitted_tree": {
+    "depth": 6,
+    "leaves": 52
+  },
+  "artifact_sha256": "24467567fc407ddb3c3b5953f20bd6e3eb944027526f0b6c8121d749503b8982",
+  "repeat": {
+    "metrics_settings_threshold_oof_and_artifact_identical": true,
+    "prediction_bytes_identical": true,
+    "training_evaluation_seconds": [
+      20.395,
+      21.185
+    ],
+    "timing_excludes": "source CSV cleaning/join/hash preparation and MLflow transfer"
+  },
+  "selection_meets_recall_floor": true,
+  "final_test_opened": false,
+  "selection_previously_inspected": true,
+  "champion_promoted": false,
+  "mlflow": {
+    "tracking_uri": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com",
+    "experiment_id": "2",
+    "experiment_name": "spbuy-shajesh-models",
+    "run_id": "98b706d480184199825fe1392e6c6dc4",
+    "model_uri": "models:/m-cfb311cebeb946cf967c13ac8d512e80",
+    "status": "FINISHED",
+    "artifact_sha256": "24467567fc407ddb3c3b5953f20bd6e3eb944027526f0b6c8121d749503b8982",
+    "source_commit": "4196d90f7389dd3fca231890f0955e4a3a1f8d4b",
+    "reload_predictions": [
+      0,
+      0,
+      1
+    ],
+    "reload_probabilities": [
+      [
+        0.9580551567997349,
+        0.041944843200263114
+      ],
+      [
+        0.7732246379746593,
+        0.22677536202536194
+      ],
+      [
+        0.06449655159709423,
+        0.9355034484029021
+      ]
+    ],
+    "reload_probabilities_verified": true,
+    "registered_model": null,
+    "champion_promoted": false,
+    "run_url": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com/#/experiments/2/runs/98b706d480184199825fe1392e6c6dc4"
+  },
+  "another_student_retrieval": "pending",
+  "offline_tests_passed": 95,
+  "live_rds_tests_excluded": 3,
+  "isolated_self_retrieval": {
+    "passed": true,
+    "predictions": [
+      0,
+      0,
+      1
+    ],
+    "probabilities_match": true,
+    "temporary_working_directory": true,
+    "isolated_python": true,
+    "repo_not_on_import_path": true,
+    "aws_and_rds_environment_removed": true,
+    "another_student": false
+  }
+}

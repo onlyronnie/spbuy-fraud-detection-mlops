@@ -1,0 +1,36 @@
+{
+  "database": "spbuy",
+  "query_seconds": 26.728,
+  "orders": 949872,
+  "fraud": 104422,
+  "invalid_labels": 0,
+  "analyses": [
+    {
+      "analysis": "tenure-country",
+      "groups": 34,
+      "sparse_groups": 7,
+      "orders": 949872,
+      "fraud": 104422,
+      "table_sha256": "ed2ee111bab92ddbba974aeae29f64836666870d0972e37fdbce063bf6cdd91a",
+      "chart_sha256": "7c6709801a45f8b07ddfb24ed22f3851d688d93150fa794c2019bf3edaec1ac5"
+    },
+    {
+      "analysis": "association-value",
+      "groups": 90,
+      "sparse_groups": 11,
+      "orders": 949872,
+      "fraud": 104422,
+      "table_sha256": "1ae8da958591f1e8ba9304019b7d6a18a146340af7ab941c9af960e7ea897b82",
+      "chart_sha256": "00c9cd96ff5feaa7154e5da4605fbf4c0cfd4f92873ebe301af68ef7da0a8104"
+    },
+    {
+      "analysis": "frequency-collection",
+      "groups": 10,
+      "sparse_groups": 0,
+      "orders": 949872,
+      "fraud": 104422,
+      "table_sha256": "e0243a07893ea24b7c8b5dec37611acdc8b316fb66406d72e3cb4ac1ac1fb89c",
+      "chart_sha256": "15f840bfd3efca2ce33303e7fbb3e98e5fbf68703021d688a0edec21f194a000"
+    }
+  ]
+}

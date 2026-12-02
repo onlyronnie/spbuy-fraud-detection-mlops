@@ -1,0 +1,226 @@
+{
+  "scope": "real isolated RDS component, no training or MLflow",
+  "code_revision": "6e14171e178a9ee3350a68d78d1fb8e1e0e39832",
+  "public_source_revision": "59109f0ee81f4d9b531797857164827598bcd1fd",
+  "preparation_execution": "20261128T124536Z-1beb698a",
+  "input": {
+    "customers": "cfa9bf526cebb38589f52fcae4fbc8c2179f57830bdc8a99f262d57cb9ca8c0e",
+    "orders": "9c1c031ff296c6e267ba58bdacb79b30f57e77bcf4a1218788ffceddf86be0f1",
+    "labels": "f13a1805491a6de35edf0f59c1f62b0f7499d2ebe8364512517d77956f889312"
+  },
+  "target": {
+    "database": "spbuy_rehearsal_shajesh_20261128112838",
+    "view_sha256": "777aec7e20a6268364270dced7f212c9023d9fd2e2bdd402b3ec201c3586af1e"
+  },
+  "preload": {
+    "totals": {
+      "customers": 901312,
+      "customer_snapshots": 901312,
+      "orders": 949889,
+      "labels": 950318,
+      "batch_runs": 1
+    },
+    "overlaps": {
+      "customer_snapshots": {
+        "source_rows": 19048,
+        "matches": 0,
+        "mismatches": 0
+      },
+      "orders": {
+        "source_rows": 20000,
+        "matches": 0,
+        "mismatches": 0
+      },
+      "labels": {
+        "source_rows": 20000,
+        "matches": 0,
+        "mismatches": 0
+      },
+      "existing_customers": 0
+    }
+  },
+  "first_load": {
+    "wall_seconds": 18.143,
+    "loader_seconds": 15.2,
+    "customers_inserted": 19048,
+    "counts": [
+      {
+        "batch_id": "practice_perf",
+        "table": "customer_snapshots",
+        "inserted": 19048,
+        "updated": 0,
+        "skipped": 0,
+        "rejected": 0
+      },
+      {
+        "batch_id": "practice_perf",
+        "table": "orders",
+        "inserted": 20000,
+        "updated": 0,
+        "skipped": 0,
+        "rejected": 0
+      },
+      {
+        "batch_id": "practice_perf",
+        "table": "labels",
+        "inserted": 20000,
+        "updated": 0,
+        "skipped": 0,
+        "rejected": 0
+      }
+    ],
+    "state": [
+      "loaded",
+      "post_load retrain_and_log: pending (database component verified separately; training and logging outstanding)"
+    ]
+  },
+  "first_load_stored": {
+    "values": {
+      "customer_snapshots": {
+        "source_rows": 19048,
+        "matches": 19048,
+        "mismatches": 0
+      },
+      "orders": {
+        "source_rows": 20000,
+        "matches": 20000,
+        "mismatches": 0
+      },
+      "labels": {
+        "source_rows": 20000,
+        "matches": 20000,
+        "mismatches": 0
+      }
+    },
+    "identities": 19048,
+    "totals": {
+      "customers": 920360,
+      "customer_snapshots": 920360,
+      "orders": 969889,
+      "labels": 970318,
+      "batch_runs": 2
+    },
+    "batch_metadata": [
+      "loaded",
+      "2026-11-28 12:56:28",
+      "2026-11-28 12:56:43",
+      19048,
+      20000,
+      20000
+    ]
+  },
+  "identical_rerun": {
+    "wall_seconds": 14.765,
+    "loader_seconds": 11.8,
+    "customers_inserted": 0,
+    "counts": [
+      {
+        "batch_id": "practice_perf",
+        "table": "customer_snapshots",
+        "inserted": 0,
+        "updated": 0,
+        "skipped": 19048,
+        "rejected": 0
+      },
+      {
+        "batch_id": "practice_perf",
+        "table": "orders",
+        "inserted": 0,
+        "updated": 0,
+        "skipped": 20000,
+        "rejected": 0
+      },
+      {
+        "batch_id": "practice_perf",
+        "table": "labels",
+        "inserted": 0,
+        "updated": 0,
+        "skipped": 20000,
+        "rejected": 0
+      }
+    ],
+    "state": [
+      "loaded",
+      "post_load retrain_and_log: pending (database component verified separately; training and logging outstanding)"
+    ]
+  },
+  "identical_rerun_stored": {
+    "values": {
+      "customer_snapshots": {
+        "source_rows": 19048,
+        "matches": 19048,
+        "mismatches": 0
+      },
+      "orders": {
+        "source_rows": 20000,
+        "matches": 20000,
+        "mismatches": 0
+      },
+      "labels": {
+        "source_rows": 20000,
+        "matches": 20000,
+        "mismatches": 0
+      }
+    },
+    "identities": 19048,
+    "totals": {
+      "customers": 920360,
+      "customer_snapshots": 920360,
+      "orders": 969889,
+      "labels": 970318,
+      "batch_runs": 2
+    },
+    "batch_metadata": [
+      "loaded",
+      "2026-11-28 12:56:28",
+      "2026-11-28 12:56:43",
+      19048,
+      20000,
+      20000
+    ]
+  },
+  "view": {
+    "customer_snapshots": 19048,
+    "customers_first_seen": 19048,
+    "orders": 20000,
+    "labels": 20000,
+    "labels_without_snapshot": 0,
+    "labelled_orders": 20000,
+    "fraud_orders": 2348,
+    "status": "loaded"
+  },
+  "cumulative": {
+    "version": "base+practice_perf_n969872_447e327604d7",
+    "base_version": "base_n949872_2d4cfc39f0d4",
+    "reader": {
+      "rows": 969872,
+      "fraud": 106770,
+      "batches": {
+        "base": {
+          "rows": 949872,
+          "fraud": 104422
+        },
+        "practice_perf": {
+          "rows": 20000,
+          "fraud": 2348
+        }
+      }
+    },
+    "partitions": {
+      "cumulative_rows": 969872,
+      "training_rows": 685486,
+      "selection_rows": 142034,
+      "excluded_from_fitting": 284386,
+      "first_seen_customer_orders_in_training": 20000,
+      "new_validation_group_orders_not_scored": 0,
+      "final_test_reference_opened": false
+    },
+    "fetch_check_version_seconds": 237.154,
+    "partition_seconds": 10.612,
+    "protocol": "base-evaluation-v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "evaluation_config_sha256": "f8ddd793a2bc9d8b42e1f5e9030310654d695c46d2775e62816b6e8b53bf1534",
+    "selection_file_sha256": "5b28ca32ba1f547c6f7b666223bd2200b6ca2ef528cb882d9dbae6c33b1fc4c3",
+    "frozen_customer_sha256": "21386d9edce20e36e038dc8be54644afea0cce00371e5326ed0c30f727598e58"
+  }
+}

@@ -1,0 +1,58 @@
+# Required roster. Open PR dependencies remain mandatory and fail if unavailable.
+# Shajesh V2 is a required slot using the merged Random Forest entrypoint.
+schema_version: 1
+mode: production
+tasks:
+  - id: veron-v1
+    student_id: veron
+    model_version: veron-v1-logreg
+    stage: v1
+    entrypoint: src.ml.models.veron_v1:train
+    mandatory: true
+  - id: elan-v1
+    student_id: elan
+    model_version: elan-hgb-v1
+    stage: v1
+    entrypoint: src.ml.models.elan_v1:train
+    mandatory: true
+  - id: titus-v1
+    student_id: titus
+    model_version: titus-mlp-v1
+    stage: v1
+    entrypoint: src.ml.models.titus_v1:train
+    mandatory: true
+    native_threads: 1
+  - id: shajesh-v1
+    student_id: shajesh
+    model_version: shajesh-tree-v1
+    stage: v1
+    entrypoint: src.ml.models.shajesh_v1:train
+    mandatory: true
+  - id: elan-v2
+    student_id: elan
+    model_version: elan-hgb-v2
+    stage: v2
+    entrypoint: src.ml.models.elan_v2:train
+    mandatory: true
+  - id: veron-v2
+    student_id: veron
+    model_version: veron-v2-logreg-crosses
+    stage: v2
+    entrypoint: src.ml.models.veron_v2:train
+    mandatory: true
+  - id: titus-v2
+    student_id: titus
+    model_version: titus-mlp-ensemble-v2
+    stage: v2
+    entrypoint: src.ml.models.titus_v2:train
+    mandatory: true
+    native_threads: 1
+    inner_workers: 3
+    dispatch_priority: 1
+  - id: shajesh-v2
+    student_id: shajesh
+    model_version: shajesh-forest-v2
+    stage: v2
+    entrypoint: src.ml.models.shajesh_v2:train
+    mandatory: true
+    dispatch_priority: 1

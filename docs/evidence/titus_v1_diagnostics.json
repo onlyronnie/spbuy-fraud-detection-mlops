@@ -1,0 +1,124 @@
+{
+  "data": "base_train_v1 only",
+  "threshold": 0.14954333078511767,
+  "out_of_fold": {
+    "precision": 0.2858691538426998,
+    "recall": 0.6100114980289093,
+    "f1": 0.38930067394922013,
+    "pr_auc": 0.3515749289865819,
+    "flagged_rate": 0.2342543644794932,
+    "true_negatives": 481102,
+    "false_positives": 111328,
+    "false_negatives": 28491,
+    "true_positives": 44565
+  },
+  "auc_all_orders": 0.7832968974189535,
+  "missed_fraud_median_score": 0.07994245053630693,
+  "missed_fraud_share_within_0.03_of_threshold": 0.1445368712926889,
+  "by_country": {
+    "BD": {
+      "orders": 41490,
+      "fraud_rate": 0.2907929621595565,
+      "flagged_rate": 0.8992287298144132,
+      "recall": 0.9636137588064649,
+      "precision": 0.3116138197217829,
+      "missed_fraud": 439,
+      "false_alarms": 25683,
+      "auc_within_group": 0.6794378256266238
+    },
+    "MY": {
+      "orders": 252674,
+      "fraud_rate": 0.038816815343090304,
+      "flagged_rate": 0.012878254193150068,
+      "recall": 0.14355628058727568,
+      "precision": 0.4326982175783651,
+      "missed_fraud": 8400,
+      "false_alarms": 1846,
+      "auc_within_group": 0.6641431200055954
+    },
+    "PH": {
+      "orders": 197029,
+      "fraud_rate": 0.08387597764796045,
+      "flagged_rate": 0.012876277096265017,
+      "recall": 0.03019484448747428,
+      "precision": 0.19668900275916437,
+      "missed_fraud": 16027,
+      "false_alarms": 2038,
+      "auc_within_group": 0.5977255720144805
+    },
+    "PK": {
+      "orders": 129653,
+      "fraud_rate": 0.24681264606295264,
+      "flagged_rate": 0.8451327774906867,
+      "recall": 0.93725,
+      "precision": 0.2737145673243653,
+      "missed_fraud": 2008,
+      "false_alarms": 79582,
+      "auc_within_group": 0.6726223981534106
+    },
+    "TH": {
+      "orders": 44640,
+      "fraud_rate": 0.059520609318996415,
+      "flagged_rate": 0.07211021505376344,
+      "recall": 0.39141889348889725,
+      "precision": 0.3230817023920472,
+      "missed_fraud": 1617,
+      "false_alarms": 2179,
+      "auc_within_group": 0.7473467561484352
+    }
+  },
+  "by_collect_type": {
+    "delivery": {
+      "orders": 657068,
+      "fraud_rate": 0.1075276835883044,
+      "flagged_rate": 0.23034602202511764,
+      "recall": 0.6010077420633235,
+      "precision": 0.2805560510858721,
+      "missed_fraud": 28190,
+      "false_alarms": 108890,
+      "auc_within_group": 0.7802609812555974
+    },
+    "pickup": {
+      "orders": 8418,
+      "fraud_rate": 0.28545972915181755,
+      "flagged_rate": 0.5393205036825849,
+      "recall": 0.8747399084477736,
+      "precision": 0.46299559471365637,
+      "missed_fraud": 301,
+      "false_alarms": 2438,
+      "auc_within_group": 0.8128546714777766
+    }
+  },
+  "refit_on_all_training_rows_by_seed": {
+    "42": {
+      "recall": 0.5961864870784056,
+      "precision": 0.29373878795235975,
+      "flagged_rate": 0.22281159934243544,
+      "pr_auc": 0.35734746005787416
+    },
+    "43": {
+      "recall": 0.6020176303109943,
+      "precision": 0.29028063783726704,
+      "flagged_rate": 0.22767120570530408,
+      "pr_auc": 0.3589872900084805
+    },
+    "44": {
+      "recall": 0.5917515330705212,
+      "precision": 0.29568553958113897,
+      "flagged_rate": 0.21969808530908239,
+      "pr_auc": 0.3573437629063282
+    },
+    "45": {
+      "recall": 0.5942017082785808,
+      "precision": 0.29466067525556267,
+      "flagged_rate": 0.22137505522279957,
+      "pr_auc": 0.3590582358548665
+    },
+    "46": {
+      "recall": 0.6011005256241787,
+      "precision": 0.292360440731001,
+      "flagged_rate": 0.22570722749990232,
+      "pr_auc": 0.3577357927400871
+    }
+  }
+}

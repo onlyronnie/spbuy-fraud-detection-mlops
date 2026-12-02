@@ -1,0 +1,13 @@
+scikit-learn
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+mlflow==3.18.0
+sqlalchemy
+pymysql
+cryptography
+python-dotenv
+requests
+jupyter
+prefect>=3.9,<4

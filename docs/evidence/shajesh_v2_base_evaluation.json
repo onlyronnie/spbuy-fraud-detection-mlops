@@ -1,0 +1,255 @@
+{
+  "contract_version": "training-contract-v1-proposal",
+  "student_id": "shajesh",
+  "model_version": "shajesh-forest-v2",
+  "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "status": "success",
+  "metrics": {
+    "precision": 0.2779750281081721,
+    "recall": 0.5947331771855415,
+    "f1": 0.3788688375844339,
+    "true_negatives": 101834,
+    "false_positives": 24403,
+    "false_negatives": 6402,
+    "true_positives": 9395
+  },
+  "artifact": {
+    "sha256": "7fbadcdf6d45987c7c5b7d940d8d337017294b3caf1bd23e01e543d7b62c5c7e"
+  },
+  "error": null,
+  "demonstration": false,
+  "parameters": {
+    "criterion": "gini",
+    "max_depth": 6,
+    "min_samples_leaf": 200,
+    "min_samples_split": 400,
+    "class_weight": "balanced",
+    "max_features": "sqrt",
+    "bootstrap": true,
+    "n_jobs": 1,
+    "algorithm": "RandomForestClassifier",
+    "seed": 42,
+    "n_estimators": 16,
+    "threshold": 0.6305520700533178,
+    "threshold_source": "training_grouped_out_of_fold",
+    "cv_folds": 5,
+    "minimum_recall": 0.6,
+    "features": [
+      "log_order_value",
+      "order_value_per_item",
+      "payment_method",
+      "collect_type",
+      "country_code"
+    ]
+  },
+  "training_rows": 665486,
+  "candidates": [
+    {
+      "n_estimators": 8,
+      "threshold": 0.625767149170157,
+      "metrics": {
+        "precision": 0.2711690431728522,
+        "recall": 0.6002792378449409,
+        "f1": 0.37357844431761067,
+        "true_negatives": 474562,
+        "false_positives": 117868,
+        "false_negatives": 29202,
+        "true_positives": 43854
+      },
+      "by_country": {
+        "MY": {
+          "precision": 0.5390173410404624,
+          "recall": 0.03803017944535073,
+          "f1": 0.07104761904761905,
+          "true_negatives": 242547,
+          "false_positives": 319,
+          "false_negatives": 9435,
+          "true_positives": 373
+        },
+        "PH": {
+          "precision": 0.2692307692307692,
+          "recall": 0.00042357497277018035,
+          "f1": 0.0008458192363460609,
+          "true_negatives": 180484,
+          "false_positives": 19,
+          "false_negatives": 16519,
+          "true_positives": 7
+        },
+        "BD": {
+          "precision": 0.3045153615392573,
+          "recall": 0.9759635308744302,
+          "f1": 0.4641949027260363,
+          "true_negatives": 2532,
+          "false_positives": 26893,
+          "false_negatives": 290,
+          "true_positives": 11775
+        },
+        "PK": {
+          "precision": 0.25910818653696815,
+          "recall": 0.9905625,
+          "f1": 0.41076878219457674,
+          "true_negatives": 7016,
+          "false_positives": 90637,
+          "false_negatives": 302,
+          "true_positives": 31698
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "fit_rows": 532101,
+          "heldout_rows": 133385,
+          "seconds": 3.099673
+        },
+        {
+          "fold": 2,
+          "fit_rows": 533236,
+          "heldout_rows": 132250,
+          "seconds": 3.192884
+        },
+        {
+          "fold": 3,
+          "fit_rows": 532028,
+          "heldout_rows": 133458,
+          "seconds": 2.998931
+        },
+        {
+          "fold": 4,
+          "fit_rows": 532505,
+          "heldout_rows": 132981,
+          "seconds": 3.046854
+        },
+        {
+          "fold": 5,
+          "fit_rows": 532074,
+          "heldout_rows": 133412,
+          "seconds": 3.714379
+        }
+      ],
+      "seconds": 16.699903
+    },
+    {
+      "n_estimators": 16,
+      "threshold": 0.6305520700533178,
+      "metrics": {
+        "precision": 0.2740934192647627,
+        "recall": 0.6019355015330705,
+        "f1": 0.3766692077740756,
+        "true_negatives": 475967,
+        "false_positives": 116463,
+        "false_negatives": 29081,
+        "true_positives": 43975
+      },
+      "by_country": {
+        "MY": {
+          "precision": 0.5860889395667047,
+          "recall": 0.10481239804241435,
+          "f1": 0.17782390589863345,
+          "true_negatives": 242140,
+          "false_positives": 726,
+          "false_negatives": 8780,
+          "true_positives": 1028
+        },
+        "PH": {
+          "precision": 0.3,
+          "recall": 0.00018153213118722014,
+          "f1": 0.000362844702467344,
+          "true_negatives": 180496,
+          "false_positives": 7,
+          "false_negatives": 16523,
+          "true_positives": 3
+        },
+        "BD": {
+          "precision": 0.3114453818827709,
+          "recall": 0.9301284707832573,
+          "f1": 0.46664033099777535,
+          "true_negatives": 4615,
+          "false_positives": 24810,
+          "false_negatives": 843,
+          "true_positives": 11222
+        },
+        "PK": {
+          "precision": 0.25864922823525577,
+          "recall": 0.99128125,
+          "f1": 0.4102534256762437,
+          "true_negatives": 6733,
+          "false_positives": 90920,
+          "false_negatives": 279,
+          "true_positives": 31721
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "fit_rows": 532101,
+          "heldout_rows": 133385,
+          "seconds": 5.799636
+        },
+        {
+          "fold": 2,
+          "fit_rows": 533236,
+          "heldout_rows": 132250,
+          "seconds": 5.781513
+        },
+        {
+          "fold": 3,
+          "fit_rows": 532028,
+          "heldout_rows": 133458,
+          "seconds": 6.193909
+        },
+        {
+          "fold": 4,
+          "fit_rows": 532505,
+          "heldout_rows": 132981,
+          "seconds": 5.866177
+        },
+        {
+          "fold": 5,
+          "fit_rows": 532074,
+          "heldout_rows": 133412,
+          "seconds": 5.361596
+        }
+      ],
+      "seconds": 29.429621
+    }
+  ],
+  "refit_seconds": 6.952534,
+  "training_seconds": 56.193177,
+  "selection_seconds": 0.437744,
+  "selection_rows": 142034,
+  "baseline_decision": {
+    "model_version": "shajesh-tree-v1",
+    "run_id": "98b706d480184199825fe1392e6c6dc4",
+    "evidence_url": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/171#issuecomment-7240187480",
+    "recorded_on": "2026-11-28",
+    "evidence_type": "Shajesh designation with teammate chat support reported by Shajesh"
+  },
+  "selection_reference": "base_selection_val_v1",
+  "reference_dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "protocol_version": "base-evaluation-v1",
+  "seconds": 59.677323,
+  "evaluation_performed": true,
+  "data_kind": "approved_base",
+  "source_sha256": {
+    "customers": "501c06997d496e127d3e1b2c28d34b47dfe0dcf124f90abf83de60867f557c7e",
+    "orders": "934d9143861feac2c00aaa9bf782418e52959d13cfa7fd47b67ebf79f10e67f8",
+    "labels": "cde4cc62977ba48f4402a8bac756518fceb5e899cdbeb420a773936d376d5ce4"
+  },
+  "train_reference_sha256": "aeefa9c8904eff8e057de1d679ec924666119101c58f1f08eaf8e10f05540b26",
+  "selection_reference_sha256": "5b28ca32ba1f547c6f7b666223bd2200b6ca2ef528cb882d9dbae6c33b1fc4c3",
+  "source_commit": "ad12c9105bd876017942c2460785dcb3777d92f2",
+  "tracked_changes": false,
+  "evaluation_config_sha256": "04f0790d2469aa832d23203b9583dbd4d3bd300aa221447c39344f8baabb08db",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.3",
+    "logical_cpus": 28,
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "joblib": "1.6.0"
+  },
+  "input_seconds": 69.895539,
+  "wall_seconds": 129.902423
+}

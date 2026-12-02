@@ -1,0 +1,21 @@
+schema_version: 1
+mode: demonstration
+tasks:
+  - id: first-success
+    student_id: shared-demo-first
+    model_version: dummy-v1
+    stage: v1
+    entrypoint: scripts.demo_model_runner:success
+    mandatory: true
+  - id: forced-failure
+    student_id: shared-demo-failure
+    model_version: forced-v1
+    stage: v1
+    entrypoint: scripts.demo_model_runner:failure
+    mandatory: true
+  - id: last-success
+    student_id: shared-demo-last
+    model_version: dummy-v1
+    stage: v1
+    entrypoint: scripts.demo_model_runner:success
+    mandatory: true

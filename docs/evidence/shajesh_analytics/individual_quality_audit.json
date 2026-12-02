@@ -1,0 +1,77 @@
+{
+  "student": "Shajesh Mogan",
+  "student_id": "",
+  "date_sgt": "2026-11-30",
+  "rubric": {
+    "F1_business_analytics_percent": 5,
+    "F2_local_prefect_percent": 5,
+    "F3_advanced_aws_percent": 5,
+    "individual_aws_claimed": false
+  },
+  "source_flow_run": "fb5bfad1-7884-492d-ba2f-e363bd217a2b",
+  "population": {
+    "orders": 949872,
+    "fraud": 104422,
+    "invalid_labels": 0
+  },
+  "original_source_table_hashes_unchanged": true,
+  "shared_services_contacted": [
+    "team RDS, read-only"
+  ],
+  "original_template_unchanged": true,
+  "live_quality_run": "1dbfae86-553e-4b09-adb2-462cd6986364",
+  "quality_checks": {
+    "focused_tests_passed": 6,
+    "report_rendered_with": "Microsoft Word PDF export",
+    "report_template_preserved": true,
+    "live_quality_run_claimed": true,
+    "extracted_package_tests_passed": 6,
+    "extracted_package_offline_replay_passed": true
+  },
+  "remaining": [
+    "Independent review of quality source changes",
+    "Student review of report and live interview preparation",
+    "Separate integrity/AI declaration and SPA submission",
+    "No advanced AWS credit without independent deployment evidence"
+  ],
+  "manifest_sha256": {
+    "INDIVIDUAL_README.txt": "f5497283bbb72d2e2a31cf9d8a0066056213ed0affb3988ecde391930264ad5c",
+    "docs/evidence/shajesh_analytics/association-value.png": "00c9cd96ff5feaa7154e5da4605fbf4c0cfd4f92873ebe301af68ef7da0a8104",
+    "docs/evidence/shajesh_analytics/frequency-collection.png": "15f840bfd3efca2ce33303e7fbb3e98e5fbf68703021d688a0edec21f194a000",
+    "docs/evidence/shajesh_analytics/freshness.json": "437fc6b0b08b13f370551bfadb8eadd723e26b0f78c3ea7f6666538c0ed586cb",
+    "docs/evidence/shajesh_analytics/quality_final/association-value-PK.png": "a06d56da4028e30fbe254208e817f10b474b03c5e95ff79055261fb336466e8a",
+    "docs/evidence/shajesh_analytics/quality_final/association-value.csv": "1ae8da958591f1e8ba9304019b7d6a18a146340af7ab941c9af960e7ea897b82",
+    "docs/evidence/shajesh_analytics/quality_final/association-value.png": "0cde82c94455c8d82867f05c03d10af94b0fb680b9ecc80a95740213a386d880",
+    "docs/evidence/shajesh_analytics/quality_final/frequency-collection.csv": "e0243a07893ea24b7c8b5dec37611acdc8b316fb66406d72e3cb4ac1ac1fb89c",
+    "docs/evidence/shajesh_analytics/quality_final/frequency-collection.png": "f36f757b78ad889800d0e2a25d097afb156812a0634175e8119d22c20ad214c7",
+    "docs/evidence/shajesh_analytics/quality_final/render_receipt.json": "816f38c5f49defc5f7cd3fb48a86e465382153a2a1ab80ad22e421b80effd701",
+    "docs/evidence/shajesh_analytics/quality_final/tenure-country.csv": "ed2ee111bab92ddbba974aeae29f64836666870d0972e37fdbce063bf6cdd91a",
+    "docs/evidence/shajesh_analytics/quality_final/tenure-country.png": "3e933d08df44e540daa04875072b43e1d37033dccb248d4db323c125cfec6449",
+    "docs/evidence/shajesh_analytics/quality_live.json": "654e4781446aa3bdc4ef57026aeb5a10cf91d33dbff40e27bccfb672f8afa23e",
+    "docs/evidence/shajesh_analytics/served_runs.json": "69357b351ed717e16e7385960a33d26930c6181a68b284e56f1a1e07606a034e",
+    "docs/evidence/shajesh_analytics/source_flow_receipt.json": "4d6e1710c9ef44eaf392d4a97c47a85959d1042be4ac59840014a23c636b8c82",
+    "docs/evidence/shajesh_analytics/tables/association-value.csv": "1ae8da958591f1e8ba9304019b7d6a18a146340af7ab941c9af960e7ea897b82",
+    "docs/evidence/shajesh_analytics/tables/frequency-collection.csv": "e0243a07893ea24b7c8b5dec37611acdc8b316fb66406d72e3cb4ac1ac1fb89c",
+    "docs/evidence/shajesh_analytics/tables/tenure-country.csv": "ed2ee111bab92ddbba974aeae29f64836666870d0972e37fdbce063bf6cdd91a",
+    "docs/evidence/shajesh_analytics/tenure-country.png": "7c6709801a45f8b07ddfb24ed22f3851d688d93150fa794c2019bf3edaec1ac5",
+    "docs/evidence/shajesh_prefect/deployment.png": "62c926e37fbfbe49e288cb7e6653aee989022d7d0d5a074003b248920821e67f",
+    "docs/evidence/shajesh_prefect/task-runs.png": "e84ac012aa4e46231b4fc5d685596521bc6d5e1a4e1339664801da62c982dc54",
+    "docs/shajesh_analytics.md": "b6b6962d2a86ff04d1fc0299432a65f2780fd66ab37595f7cced01ad899f84d5",
+    "requirements-individual.txt": "9f7eaa4289c64bf6349f8fa4a42764ef22f404677c4545e0e642531b199a6bc3",
+    "scripts/render_shajesh_saved_results.py": "c533278dca52795ffdc71bc2065418b90d5163a3517b67aaca26c134c0f61de5",
+    "scripts/verify_shajesh_freshness.py": "f71905908fc3348bd9261527284f0a22966939451dfc9c2e6347673c9de0df51",
+    "src/analytics/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/analytics/shajesh/__init__.py": "78d1dcbbfb1f5aab12df63832a9f12aa6cd5f4800dac04ae30fac9fddd7e6ff9",
+    "src/analytics/shajesh/analysis.py": "9783dff613458364312d4a41a4fb46551df3d1f65e192e2ae56b3d93168bbb1b",
+    "src/analytics/shajesh/prefect_flow.py": "d6ef66b09467ec2eaaa54bd9ef2daf55640fe551a31de1060f4de76ca8bf3f3b",
+    "src/config.py": "9b5448e88bec59986838caa97a5e940afc18e742c780de37494e054b84ff8a39",
+    "src/db/connection.py": "76660d0dc6d858d726301f992c5c888d4040dd1dd2a17f25beb79db9e740e212",
+    "tests/test_shajesh_analytics.py": "918c6af2c79d43c9ce34dd466cc38e25f22fb61f36dbcff8df0dfd8c0741d495",
+    "ST1519_CA1_Part2_Individual_Shajesh_Mogan_Live_Verified.docx": "db4f5f5a63abb26e5559e6695505ce571e4457b6358fbf491a4b41b106f579ec",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/db/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".env.example": "7dd5426b02506ce47d6c64e01ebb08113cc55e67a4e750aa87f85245e78b5612"
+  }
+}

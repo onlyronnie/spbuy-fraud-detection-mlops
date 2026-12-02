@@ -1,0 +1,134 @@
+[
+  {
+    "owner": "Elan",
+    "model_version": "elan-hgb-v1",
+    "source_commit": "f53d0830bed83ecb923583ede98982572daa5770",
+    "run_source_commit": null,
+    "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+    "selection_reference": "base_selection_val_v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "protocol_version": "base-evaluation-v1",
+    "run_id": "49774918321f4ccaac14f2dd34d555bd",
+    "threshold": 0.5743802276295468,
+    "metrics": {
+      "precision": 0.29077842132395304,
+      "recall": 0.6070139899981009,
+      "f1": 0.3932012957723377,
+      "false_positives": 23388,
+      "true_positives": 9589,
+      "false_negatives": 6208,
+      "true_negatives": 102849
+    },
+    "evidence": {
+      "#359": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/359",
+      "receipt": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/blob/f53d0830bed83ecb923583ede98982572daa5770/docs/evidence/elan_v1_mlflow.json",
+      "retrieval": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/167#issuecomment-7159955338"
+    },
+    "provenance": "Pinned published receipt and hash-checked training evidence. Exact run Git tag unavailable."
+  },
+  {
+    "owner": "Veron",
+    "model_version": "veron-v1-logreg",
+    "source_commit": "75264b436fd25ae629d1d90d466fd0d725e6b2f6",
+    "run_source_commit": null,
+    "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+    "selection_reference": "base_selection_val_v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "protocol_version": "base-evaluation-v1",
+    "run_id": "5f6b1a962147409087f7752e4a80bc8a",
+    "threshold": 0.5918217094550815,
+    "metrics": {
+      "true_positives": 9452,
+      "false_positives": 25766,
+      "false_negatives": 6345,
+      "true_negatives": 100471,
+      "precision": 0.26838548469532625,
+      "recall": 0.5983414572387162,
+      "f1": 0.37055767911398607
+    },
+    "evidence": {
+      "#364": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/364",
+      "replacement": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/364#issuecomment-7186462100",
+      "source": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/blob/75264b436fd25ae629d1d90d466fd0d725e6b2f6/src/ml/models/veron_v1.py"
+    },
+    "provenance": "Replacement run and unchanged counts corroborated by owner and Elan’s re-review. Full precision recomputed from counts. Approved dataset/reference linked via the reviewed hash-checking command and #350 config. Exact run Git tag unavailable."
+  },
+  {
+    "owner": "Titus",
+    "model_version": "titus-mlp-v1",
+    "source_commit": "0818b6a19f2c720228976440f68e44ad56098223",
+    "run_source_commit": null,
+    "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+    "selection_reference": "base_selection_val_v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "protocol_version": "base-evaluation-v1",
+    "run_id": "b8692357c4324d5282c8026170174836",
+    "threshold": 0.14954333078511767,
+    "metrics": {
+      "precision": 0.2943243497631224,
+      "recall": 0.5938469329619548,
+      "f1": 0.3935808684707363,
+      "true_negatives": 103745,
+      "false_positives": 22492,
+      "false_negatives": 6416,
+      "true_positives": 9381
+    },
+    "evidence": {
+      "#373": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/373",
+      "receipt": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/blob/0818b6a19f2c720228976440f68e44ad56098223/docs/evidence/titus_v1_mlflow.json"
+    },
+    "provenance": "Source digest e15520d0671b0afe48883288abf50481cf4a02f61e4599dcfea86b520cd60096 matches the owner’s receipt at both #373 commits. Exact run Git tag unspecified. Peer rerun used the approved reference."
+  },
+  {
+    "owner": "Shajesh",
+    "model_version": "shajesh-logreg-v1",
+    "source_commit": "6638b658435dde68a0140c2f1e2f841275216b48",
+    "run_source_commit": "8efbadbd9bc0c11c09a3b7aa6611f364fb5abbd0",
+    "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+    "selection_reference": "base_selection_val_v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "protocol_version": "base-evaluation-v1",
+    "run_id": "3596014efe924c20bdb286098ad4cc8d",
+    "threshold": 0.5900364263745295,
+    "metrics": {
+      "precision": 0.26979597660151233,
+      "recall": 0.5985313667151991,
+      "f1": 0.3719365878604304,
+      "true_negatives": 100647,
+      "false_positives": 25590,
+      "false_negatives": 6342,
+      "true_positives": 9455
+    },
+    "evidence": {
+      "#358": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/358",
+      "receipt": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/blob/6638b658435dde68a0140c2f1e2f841275216b48/docs/evidence/shajesh_v1.json"
+    },
+    "provenance": "Published fitted-run source commit. Earlier evaluation retained."
+  },
+  {
+    "owner": "Shajesh",
+    "model_version": "shajesh-tree-v1",
+    "source_commit": "bc708b7665ace2592cb55c755f3563cd0cf541ed",
+    "run_source_commit": "4196d90f7389dd3fca231890f0955e4a3a1f8d4b",
+    "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+    "selection_reference": "base_selection_val_v1",
+    "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+    "protocol_version": "base-evaluation-v1",
+    "run_id": "98b706d480184199825fe1392e6c6dc4",
+    "threshold": 0.6236695006325459,
+    "metrics": {
+      "precision": 0.2772053279718522,
+      "recall": 0.6284104576818383,
+      "f1": 0.3847077972407379,
+      "true_negatives": 100353,
+      "false_positives": 25884,
+      "false_negatives": 5870,
+      "true_positives": 9927
+    },
+    "evidence": {
+      "#365": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/365",
+      "receipt": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/blob/bc708b7665ace2592cb55c755f3563cd0cf541ed/docs/evidence/shajesh_v1.json"
+    },
+    "provenance": "Published fitted-run source commit. Proposed V1 identity awaits team decision."
+  }
+]

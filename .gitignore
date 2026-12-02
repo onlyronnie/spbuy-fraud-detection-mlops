@@ -159,9 +159,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Conda environments
-conda-meta/
-
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -221,3 +218,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- CA1 (from Tutorial 3) ---
+data/raw/
+data/processed/
+*.csv
+*.parquet
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+*.pkl
+*.joblib
+mlruns/
+mlflow.db
+artifacts/
+
+# PBI-47: synthetic practice batches are shared so everyone tests with identical data
+!tests/fixtures/batches/**/*.csv
+
+# Generated analytics outputs (charts, tables, per-run Prefect folders), recreated on every run
+outputs/
+# PBI-27: downloaded batches (one folder per execution ID)
+data/incoming/

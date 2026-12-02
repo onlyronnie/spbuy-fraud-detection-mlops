@@ -1,0 +1,21 @@
+{
+  "observed_at_utc": "2026-11-25T12:07:30.383368+00:00",
+  "scope": "Read-only execution from Shajesh workspace; not formal human code approval",
+  "source_commit": "7fa4c4a7d7f073b7a0c2ab3e8f707ca81cbc4f8d",
+  "run_id": "dd2f827e54ea4a5aa0744e007ac7efb3",
+  "status": "FINISHED",
+  "student": "veron",
+  "model_version": "veron-v1-logreg",
+  "checks_passed": 7,
+  "checks_total": 7,
+  "probe_rows": 20,
+  "probe_prediction_tolerance": 1e-12,
+  "threshold": 0.5918217094550815,
+  "command": "python -m src.ml.models.veron_mlflow read --run-id dd2f827e54ea4a5aa0744e007ac7efb3",
+  "initial_attempt": "stopped: shared load_settings requires unrelated RDS fields",
+  "retry": "unused RDS placeholder fields supplied in child environment; read path opens no RDS connection",
+  "database_writes": false,
+  "mlflow_writes": false,
+  "aws_changes": false,
+  "original_joblib_hash_download_verified": false
+}

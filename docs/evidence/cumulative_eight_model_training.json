@@ -1,0 +1,273 @@
+{
+  "revision": "eecfdb059ab3ad8d77b6e50378e6e4d3339fbd7b",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "manifest_sha256": "345b6d527ab6dacecb7f8af5c3fa63c783692e0aff370c68e3c53fc97642c599",
+  "config_sha256": "04f0790d2469aa832d23203b9583dbd4d3bd300aa221447c39344f8baabb08db",
+  "dataset_version": "base+practice_perf_n969872_447e327604d7",
+  "read_profile": "compressed",
+  "workers_requested": 4,
+  "sample_interval_seconds": 0.5,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.3",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0",
+    "host_ram_bytes": 34053414912
+  },
+  "database_writes": false,
+  "shared_logging": false,
+  "cumulative_read_seconds": 32.279645,
+  "partition_and_request_seconds": 25.248279,
+  "partitions": {
+    "cumulative": 969872,
+    "training": 685486,
+    "selection": 142034,
+    "excluded_from_fitting_including_selection": 284386
+  },
+  "references": {
+    "candidate_base_train_v1.csv": "aeefa9c8904eff8e057de1d679ec924666119101c58f1f08eaf8e10f05540b26",
+    "candidate_base_selection_val_v1.csv": "5b28ca32ba1f547c6f7b666223bd2200b6ca2ef528cb882d9dbae6c33b1fc4c3",
+    "frozen_base_customers_v1.csv": "21386d9edce20e36e038dc8be54644afea0cce00371e5326ed0c30f727598e58"
+  },
+  "selection_reference": "base_selection_val_v1",
+  "seed": 42,
+  "cv_folds": 5,
+  "preparation_wall_seconds": 64.760281,
+  "runner_call_seconds": 461.691123,
+  "runner_seconds": 455.669755,
+  "runner_status": "success",
+  "execution": {
+    "requested_workers": 4,
+    "workers": 4,
+    "available_cpus": 28,
+    "native_threads": 7,
+    "native_thread_policy": "allocated",
+    "start_method": "spawn",
+    "input_serialization_seconds": 1.25828,
+    "input_serialized_bytes": 121470651,
+    "parent_memory_after_tasks": {
+      "rss_bytes": 1042030592,
+      "peak_working_set_bytes": 1457266688
+    }
+  },
+  "tasks": [
+    {
+      "task": "veron-v1",
+      "entrypoint": "src.ml.models.veron_v1:train",
+      "seconds": 39.749515,
+      "model_version": "veron-v1-logreg",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "1f9dc7b4d63f46b1d1ad2fe27170b2f08bce1f6d9d66186420e4724ec0dc100c",
+        "threshold": 0.5935267233070401,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.582267
+      }
+    },
+    {
+      "task": "elan-v1",
+      "entrypoint": "src.ml.models.elan_v1:train",
+      "seconds": 48.973909,
+      "model_version": "elan-hgb-v1",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "f941c81dcdeab0a2530770d8da1e80632dd6e55876f4563521fd0f0dbc72f3ed",
+        "threshold": 0.5720109820323782,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.1676
+      }
+    },
+    {
+      "task": "titus-v1",
+      "entrypoint": "src.ml.models.titus_v1:train",
+      "seconds": 110.275114,
+      "model_version": "titus-mlp-v1",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "a0d65e097959742d696276e9d81e81e05d3f10cb8f1b01d72e9c56b0296151b4",
+        "threshold": 0.13692830589146715,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.045432
+      }
+    },
+    {
+      "task": "shajesh-v1",
+      "entrypoint": "src.ml.models.shajesh_v1:train",
+      "seconds": 39.285705,
+      "model_version": "shajesh-tree-v1",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "0b230d5da65f8c9a41309c9acb412d96bc08cb0d60f3ae62142d87e1eecac72d",
+        "threshold": 0.624735132778987,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.033496
+      }
+    },
+    {
+      "task": "elan-v2",
+      "entrypoint": "src.ml.models.elan_v2:train",
+      "seconds": 44.976077,
+      "model_version": "elan-hgb-v2",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "ef444ef24b4ac874d42c1dba3046ffdb8214226b75826c0415149c01ad66f2a4",
+        "threshold": 0.573019535495095,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.084417
+      }
+    },
+    {
+      "task": "veron-v2",
+      "entrypoint": "src.ml.models.veron_v2:train",
+      "seconds": 48.267777,
+      "model_version": "veron-v2-logreg-crosses",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "b42330816d483d2a72652c00077a1580bb338639a3e8cc72ceb18f013ddec5b1",
+        "threshold": 0.591827181592247,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.059563
+      }
+    },
+    {
+      "task": "titus-v2",
+      "entrypoint": "src.ml.models.titus_v2:train",
+      "seconds": 400.784919,
+      "model_version": "titus-mlp-ensemble-v2",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "a47a2b82d46b3752aae4121deade95ff56b075e0b766645cac61b4e03faacd09",
+        "threshold": 0.13888901676187082,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.047572
+      }
+    },
+    {
+      "task": "shajesh-v2",
+      "entrypoint": "src.ml.models.shajesh_v2:train",
+      "seconds": 92.149495,
+      "model_version": "shajesh-forest-v2",
+      "status": "success",
+      "error": null,
+      "verification": {
+        "hash": "706ee17d40ef68a82a6bd175d01aed3b1a29a891dfa0b3d616b30b9937a92862",
+        "threshold": 0.6140874498721013,
+        "threshold_matches_receipt": true,
+        "synthetic_probes": 6,
+        "predictions_match_threshold": true,
+        "reload_and_probe_seconds": 0.056837
+      }
+    }
+  ],
+  "sampled_memory": {
+    "prepare": {
+      "samples": 122,
+      "peak_tree_rss_bytes": 1362264064,
+      "min_available_ram_bytes": 2789851136,
+      "max_processes": 1
+    },
+    "runner": {
+      "samples": 879,
+      "peak_tree_rss_bytes": 4483121152,
+      "min_available_ram_bytes": 224079872,
+      "max_processes": 5
+    },
+    "verification": {
+      "samples": 2,
+      "peak_tree_rss_bytes": 1049751552,
+      "min_available_ram_bytes": 8084316160,
+      "max_processes": 1
+    }
+  },
+  "total_wall_seconds": 527.544837,
+  "scope": "standalone real-model cumulative training and local artifact verification",
+  "run_date_sgt": "2026-11-29",
+  "execution_id": "cumulative-practice-eecfdb0-20261129",
+  "titus_artifact_revision": "1445dfea4bde65b937210dff340f990360b55575",
+  "excluded_titus_revision": "4eaf195f7e459fbc9153d304f5a56fa7b8cd6dd4",
+  "worker_assignments": [
+    {
+      "tasks": [
+        {
+          "task": "veron-v1",
+          "seconds": 39.749515
+        },
+        {
+          "task": "veron-v2",
+          "seconds": 48.267777
+        }
+      ],
+      "total_task_seconds": 88.017292
+    },
+    {
+      "tasks": [
+        {
+          "task": "elan-v1",
+          "seconds": 48.973909
+        },
+        {
+          "task": "titus-v2",
+          "seconds": 400.784919
+        }
+      ],
+      "total_task_seconds": 449.758828
+    },
+    {
+      "tasks": [
+        {
+          "task": "titus-v1",
+          "seconds": 110.275114
+        }
+      ],
+      "total_task_seconds": 110.275114
+    },
+    {
+      "tasks": [
+        {
+          "task": "shajesh-v1",
+          "seconds": 39.285705
+        },
+        {
+          "task": "elan-v2",
+          "seconds": 44.976077
+        },
+        {
+          "task": "shajesh-v2",
+          "seconds": 92.149495
+        }
+      ],
+      "total_task_seconds": 176.411277
+    }
+  ],
+  "worker_ready_seconds_range": [
+    3.958605,
+    4.010385
+  ],
+  "worker_input_read_seconds_range": [
+    0.521403,
+    0.540407
+  ]
+}

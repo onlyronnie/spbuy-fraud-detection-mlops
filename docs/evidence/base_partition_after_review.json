@@ -1,0 +1,66 @@
+{
+  "scope": "offline base membership/training-only baseline; not cumulative RDS or reuse approval",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "source_sha256_before_after_match": true,
+  "counts": {
+    "cumulative_rows": 949872,
+    "training_rows": 665486,
+    "selection_rows": 142034,
+    "excluded_from_fitting": 284386,
+    "first_seen_customer_orders_in_training": 0,
+    "new_validation_group_orders_not_scored": 0,
+    "final_test_reference_opened": false
+  },
+  "baseline": {
+    "feature_columns": [
+      "log_order_value",
+      "order_value_per_item",
+      "payment_method",
+      "collect_type",
+      "country_code"
+    ],
+    "training_fraud_rate": 0.1097784175775298,
+    "categories": {
+      "payment_method": [
+        "adyen hpp molpay",
+        "antfinancial bkash",
+        "antfinancial gcash",
+        "antfinancial truemoney",
+        "balance",
+        "boost wallet",
+        "credit card",
+        "cybersource",
+        "cybersource applepay",
+        "generic creditcard",
+        "invoice",
+        "jazzcash wallet",
+        "no payment",
+        "on delivery",
+        "online banking",
+        "payment on delivery",
+        "paypal",
+        "unknown",
+        "xendit directdebit"
+      ],
+      "collect_type": [
+        "delivery",
+        "pickup"
+      ],
+      "country_code": [
+        "BD",
+        "MY",
+        "PH",
+        "PK",
+        "TH"
+      ]
+    }
+  },
+  "timings_seconds": {
+    "local_source_load_and_clean": 38.651302599999326,
+    "local_join": 15.13318629999776,
+    "partition_resolution": 14.899508800001058
+  },
+  "final_test_reference_opened": false,
+  "model_training_performed": false,
+  "validation_reuse_ledger_verified": false
+}

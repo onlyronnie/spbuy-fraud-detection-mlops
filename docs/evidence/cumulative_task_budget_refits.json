@@ -1,0 +1,366 @@
+{
+  "measurement": "approved training full-partition refits only",
+  "training_rows": 665486,
+  "selection_rows": 0,
+  "folds_run": 0,
+  "seed": 42,
+  "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "train_reference_sha256": "aeefa9c8904eff8e057de1d679ec924666119101c58f1f08eaf8e10f05540b26",
+  "input_seconds": 56.92254010000033,
+  "provenance": {
+    "code_revision": "0e88dd2502dc51ca5f6aac626020a622cfee84c7",
+    "manifest_sha256": "345b6d527ab6dacecb7f8af5c3fa63c783692e0aff370c68e3c53fc97642c599",
+    "input_bundle_sha256": null,
+    "environment": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.13.3",
+      "logical_cpus": 28,
+      "packages": {
+        "pandas": "3.1.1",
+        "numpy": "2.5.5",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "PyYAML": "6.0.4"
+      }
+    }
+  },
+  "runs": [
+    {
+      "policy": "uniform",
+      "wall_seconds": 58.065651400000206,
+      "execution": {
+        "requested_workers": 4,
+        "workers": 4,
+        "available_cpus": 28,
+        "native_threads": 7,
+        "native_thread_policy": "override",
+        "start_method": "spawn",
+        "input_serialization_seconds": 0.355638,
+        "input_serialized_bytes": 34177929,
+        "dispatch_order": [
+          "elan-v1",
+          "elan-v2",
+          "titus-v1",
+          "titus-v2"
+        ],
+        "parent_memory_after_tasks": {
+          "rss_bytes": 530849792,
+          "peak_working_set_bytes": 1214382080
+        }
+      },
+      "memory": {
+        "system_total_bytes": 34053414912,
+        "sampled_tree_rss_max_bytes": 2373976064,
+        "sampled_tree_private_max_bytes": 10006949888,
+        "sampled_available_min_bytes": 10637635584
+      },
+      "tasks": [
+        {
+          "task_id": "elan-v1",
+          "status": "success",
+          "seconds": 3.5912701999986893,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 1.942689,
+            "input_read_seconds": 0.169284,
+            "after_input": {
+              "rss_bytes": 322084864,
+              "peak_working_set_bytes": 354914304
+            },
+            "after_task": {
+              "rss_bytes": 327393280,
+              "peak_working_set_bytes": 426500096
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "elan-v2",
+          "status": "success",
+          "seconds": 3.626298700000916,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 1.944771,
+            "input_read_seconds": 0.167743,
+            "after_input": {
+              "rss_bytes": 321974272,
+              "peak_working_set_bytes": 354836480
+            },
+            "after_task": {
+              "rss_bytes": 327364608,
+              "peak_working_set_bytes": 426459136
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "titus-v1",
+          "status": "success",
+          "seconds": 11.607262500001525,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 1.944804,
+            "input_read_seconds": 0.172003,
+            "after_input": {
+              "rss_bytes": 323518464,
+              "peak_working_set_bytes": 356319232
+            },
+            "after_task": {
+              "rss_bytes": 335282176,
+              "peak_working_set_bytes": 624496640
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "titus-v2",
+          "status": "success",
+          "seconds": 55.148979699995834,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 1.945386,
+            "input_read_seconds": 0.172898,
+            "after_input": {
+              "rss_bytes": 320577536,
+              "peak_working_set_bytes": 353390592
+            },
+            "after_task": {
+              "rss_bytes": 335187968,
+              "peak_working_set_bytes": 624209920
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        }
+      ]
+    },
+    {
+      "policy": "titus-capped",
+      "wall_seconds": 58.851083699999435,
+      "execution": {
+        "requested_workers": 2,
+        "workers": 2,
+        "available_cpus": 28,
+        "native_threads": 7,
+        "native_thread_policy": "override",
+        "start_method": "spawn",
+        "input_serialization_seconds": 0.587766,
+        "input_serialized_bytes": 34177929,
+        "dispatch_order": [
+          "titus-v2",
+          "elan-v1",
+          "elan-v2",
+          "titus-v1"
+        ],
+        "parent_memory_after_tasks": {
+          "rss_bytes": 525922304,
+          "peak_working_set_bytes": 1214382080
+        }
+      },
+      "memory": {
+        "system_total_bytes": 34053414912,
+        "sampled_tree_rss_max_bytes": 1646936064,
+        "sampled_tree_private_max_bytes": 6232547328,
+        "sampled_available_min_bytes": 10338213888
+      },
+      "tasks": [
+        {
+          "task_id": "elan-v1",
+          "status": "success",
+          "seconds": 4.047793799996725,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 2.871312,
+            "input_read_seconds": 0.187639,
+            "after_input": {
+              "rss_bytes": 321527808,
+              "peak_working_set_bytes": 354340864
+            },
+            "after_task": {
+              "rss_bytes": 326758400,
+              "peak_working_set_bytes": 425459712
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "elan-v2",
+          "status": "success",
+          "seconds": 4.242242899999837,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 2.871312,
+            "input_read_seconds": 0.187639,
+            "after_input": {
+              "rss_bytes": 321527808,
+              "peak_working_set_bytes": 354340864
+            },
+            "after_task": {
+              "rss_bytes": 328261632,
+              "peak_working_set_bytes": 428339200
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "titus-v1",
+          "status": "success",
+          "seconds": 12.2330271000028,
+          "native_threads": 1,
+          "worker": {
+            "ready_seconds": 2.871312,
+            "input_read_seconds": 0.187639,
+            "after_input": {
+              "rss_bytes": 321527808,
+              "peak_working_set_bytes": 354340864
+            },
+            "after_task": {
+              "rss_bytes": 328716288,
+              "peak_working_set_bytes": 627195904
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 2.7755575615628914e-16
+        },
+        {
+          "task_id": "titus-v2",
+          "status": "success",
+          "seconds": 54.870557400005055,
+          "native_threads": 1,
+          "worker": {
+            "ready_seconds": 2.871241,
+            "input_read_seconds": 0.17888,
+            "after_input": {
+              "rss_bytes": 323194880,
+              "peak_working_set_bytes": 355995648
+            },
+            "after_task": {
+              "rss_bytes": 327856128,
+              "peak_working_set_bytes": 623292416
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "policy": "titus-capped",
+      "wall_seconds": 57.62438220000331,
+      "execution": {
+        "requested_workers": 4,
+        "workers": 4,
+        "available_cpus": 28,
+        "native_threads": 7,
+        "native_thread_policy": "override",
+        "start_method": "spawn",
+        "input_serialization_seconds": 0.549675,
+        "input_serialized_bytes": 34177929,
+        "dispatch_order": [
+          "titus-v2",
+          "elan-v1",
+          "elan-v2",
+          "titus-v1"
+        ],
+        "parent_memory_after_tasks": {
+          "rss_bytes": 526757888,
+          "peak_working_set_bytes": 1214382080
+        }
+      },
+      "memory": {
+        "system_total_bytes": 34053414912,
+        "sampled_tree_rss_max_bytes": 2468577280,
+        "sampled_tree_private_max_bytes": 10107133952,
+        "sampled_available_min_bytes": 9355743232
+      },
+      "tasks": [
+        {
+          "task_id": "elan-v1",
+          "status": "success",
+          "seconds": 8.301743100004387,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 3.038628,
+            "input_read_seconds": 0.245972,
+            "after_input": {
+              "rss_bytes": 323371008,
+              "peak_working_set_bytes": 356237312
+            },
+            "after_task": {
+              "rss_bytes": 327127040,
+              "peak_working_set_bytes": 426233856
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "elan-v2",
+          "status": "success",
+          "seconds": 8.33071259999997,
+          "native_threads": 7,
+          "worker": {
+            "ready_seconds": 3.045513,
+            "input_read_seconds": 0.252575,
+            "after_input": {
+              "rss_bytes": 322375680,
+              "peak_working_set_bytes": 355176448
+            },
+            "after_task": {
+              "rss_bytes": 328069120,
+              "peak_working_set_bytes": 427171840
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 0.0
+        },
+        {
+          "task_id": "titus-v1",
+          "status": "success",
+          "seconds": 16.558822599996347,
+          "native_threads": 1,
+          "worker": {
+            "ready_seconds": 3.101267,
+            "input_read_seconds": 0.259433,
+            "after_input": {
+              "rss_bytes": 321531904,
+              "peak_working_set_bytes": 354373632
+            },
+            "after_task": {
+              "rss_bytes": 326582272,
+              "peak_working_set_bytes": 624029696
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 2.7755575615628914e-16
+        },
+        {
+          "task_id": "titus-v2",
+          "status": "success",
+          "seconds": 53.443748500001675,
+          "native_threads": 1,
+          "worker": {
+            "ready_seconds": 3.037681,
+            "input_read_seconds": 0.25685,
+            "after_input": {
+              "rss_bytes": 323010560,
+              "peak_working_set_bytes": 355872768
+            },
+            "after_task": {
+              "rss_bytes": 327278592,
+              "peak_working_set_bytes": 622985216
+            }
+          },
+          "probe_count": 257,
+          "maximum_absolute_score_delta": 2.220446049250313e-16
+        }
+      ]
+    }
+  ]
+}

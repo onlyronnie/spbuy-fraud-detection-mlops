@@ -1,0 +1,55 @@
+{
+  "observed_at_utc": "2026-11-25T10:13:21.401029+00:00",
+  "scope": "read-only fetch/check/version benchmark",
+  "compression": "ON",
+  "sql_view": "labelled_orders",
+  "output_columns": [
+    "country_code",
+    "order_id",
+    "customer_id",
+    "order_batch_id",
+    "snapshot_batch_id",
+    "payment_method",
+    "collect_type",
+    "order_value",
+    "num_items_ordered",
+    "order_date",
+    "is_fraud"
+  ],
+  "statement_timeout_ms": 60000,
+  "reads": [
+    {
+      "attempt": 1,
+      "seconds": 55.649929,
+      "rows": 949872,
+      "dataset_version": "base_n949872_2d4cfc39f0d4",
+      "loaded_batches": {
+        "base": 949872
+      }
+    },
+    {
+      "attempt": 2,
+      "seconds": 69.675402,
+      "rows": 949872,
+      "dataset_version": "base_n949872_2d4cfc39f0d4",
+      "loaded_batches": {
+        "base": 949872
+      }
+    }
+  ],
+  "dataset_version_stable": true,
+  "database_writes": false,
+  "full_etl_budget_verified": false,
+  "read_profile": "compressed",
+  "connector_version": "26.10.0",
+  "native_extension": true,
+  "baseline_observation": {
+    "driver": "PyMySQL",
+    "observed_active_server_seconds": 344,
+    "outcome": "stopped without complete dataset; not an exact completed elapsed benchmark"
+  },
+  "query_order_probe": {
+    "outcome": "STRAIGHT_JOIN full read hit 90000ms SQL timeout; no semantic query change adopted"
+  },
+  "prototype_compressed_seconds": 25.728675
+}

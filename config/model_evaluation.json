@@ -1,0 +1,47 @@
+{
+  "status": "approved",
+  "protocol_version": "base-evaluation-v1",
+  "selection_reference": "base_selection_val_v1",
+  "minimum_recall": 0.6,
+  "group_by_customer": true,
+  "seed": 42,
+  "cv_folds": 5,
+  "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "source_sha256": {
+    "customers": "501c06997d496e127d3e1b2c28d34b47dfe0dcf124f90abf83de60867f557c7e",
+    "orders": "934d9143861feac2c00aaa9bf782418e52959d13cfa7fd47b67ebf79f10e67f8",
+    "labels": "cde4cc62977ba48f4402a8bac756518fceb5e899cdbeb420a773936d376d5ce4"
+  },
+  "reference_files": {
+    "candidate_base_train_v1.csv": "aeefa9c8904eff8e057de1d679ec924666119101c58f1f08eaf8e10f05540b26",
+    "candidate_base_selection_val_v1.csv": "5b28ca32ba1f547c6f7b666223bd2200b6ca2ef528cb882d9dbae6c33b1fc4c3",
+    "candidate_base_final_test_v1.csv": "84956cf26d3bb8424097251af7727fd4b6cd944f88636e713055d2193809be89"
+  },
+  "approval_links": {
+    "shajesh": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/157#issuecomment-7153037202",
+    "veron": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/350#issuecomment-7160352997",
+    "elan": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/350#issuecomment-7149829623",
+    "titus": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/157#issuecomment-7153037202"
+  },
+  "approval_evidence": {
+    "shajesh": "instruction to proceed",
+    "veron": "direct GitHub comment",
+    "elan": "direct GitHub comment",
+    "titus": "verbal confirmation reported by Shajesh"
+  },
+  "capacity_status": "unmeasured; review operational limits separately",
+  "frozen_customer_membership": {
+    "filename": "frozen_base_customers_v1.csv",
+    "sha256": "21386d9edce20e36e038dc8be54644afea0cce00371e5326ed0c30f727598e58",
+    "customers": 622097,
+    "base_reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879"
+  },
+  "shajesh_v1_decision": {
+    "model_version": "shajesh-tree-v1",
+    "run_id": "98b706d480184199825fe1392e6c6dc4",
+    "evidence_url": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/171#issuecomment-7240187480",
+    "recorded_on": "2026-11-28",
+    "evidence_type": "Shajesh designation with teammate chat support reported by Shajesh"
+  }
+}

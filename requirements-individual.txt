@@ -1,0 +1,8 @@
+pandas>=2,<4
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+SQLAlchemy>=2,<3
+PyMySQL>=1,<2
+cryptography
+python-dotenv>=1,<2
+prefect>=3.9,<4

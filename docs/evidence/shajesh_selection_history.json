@@ -1,0 +1,71 @@
+{
+  "selection_reference": "base_selection_val_v1",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "scope": "known Shajesh manual candidate evaluations; not a complete team selection-round ledger",
+  "known_shajesh_candidate_evaluations": 3,
+  "team_champion_selection_round_count": null,
+  "proposed_current_v1": "shajesh-tree-v1",
+  "official_v1_designation": {
+    "model_version": "shajesh-tree-v1",
+    "recorded_on": "2026-11-28",
+    "evidence_url": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/171#issuecomment-7240187480",
+    "evidence_type": "Shajesh designated the tree and reported Ronnie and Titus supported it in chat",
+    "earlier_differing_position": "Elan preferred the earlier LR and raised the known selection result before the switch",
+    "team_top_two_decision": "pending"
+  },
+  "entries": [
+    {
+      "sequence": 1,
+      "model_version": "shajesh-logreg-v1",
+      "algorithm": "LogisticRegression",
+      "pr": 358,
+      "run_id": "3596014efe924c20bdb286098ad4cc8d",
+      "metrics": {
+        "precision": 0.26979597660151233,
+        "recall": 0.5985313667151991,
+        "f1": 0.3719365878604304,
+        "true_negatives": 100647,
+        "false_positives": 25590,
+        "false_negatives": 6342,
+        "true_positives": 9455
+      },
+      "threshold_source": "training_grouped_out_of_fold",
+      "selection_result_known_before_next_candidate": true
+    },
+    {
+      "sequence": 2,
+      "model_version": "shajesh-tree-v1",
+      "algorithm": "DecisionTreeClassifier",
+      "pr": 365,
+      "run_id": "98b706d480184199825fe1392e6c6dc4",
+      "metrics": {
+        "precision": 0.2772053279718522,
+        "recall": 0.6284104576818383,
+        "f1": 0.3847077972407379,
+        "true_negatives": 100353,
+        "false_positives": 25884,
+        "false_negatives": 5870,
+        "true_positives": 9927
+      },
+      "threshold_source": "training_grouped_out_of_fold",
+      "selection_result_known_before_next_candidate": false
+    },
+    {
+      "sequence": 3,
+      "model_version": "shajesh-forest-v2",
+      "algorithm": "RandomForestClassifier",
+      "pr": 380,
+      "source_commit": "ad12c9105bd876017942c2460785dcb3777d92f2",
+      "metrics": {
+        "precision": 0.2779750281081721,
+        "recall": 0.5947331771855415,
+        "f1": 0.3788688375844339,
+        "true_negatives": 101834,
+        "false_positives": 24403,
+        "false_negatives": 6402,
+        "true_positives": 9395
+      },
+      "threshold_source": "training_grouped_out_of_fold"
+    }
+  ]
+}

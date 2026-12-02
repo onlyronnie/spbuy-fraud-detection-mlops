@@ -1,0 +1,162 @@
+{
+  "pbi": "PBI-22",
+  "issues": [
+    "#28",
+    "#172"
+  ],
+  "decision": "PBI-21 #171, docs/model_reviews.md",
+  "registered_at": "2026-11-29T12:34:27+00:00",
+  "mlflow_version": "3.18.0",
+  "reference": "base_selection_val_v1",
+  "aliases_set": "none (PBI-23 sets @champion)",
+  "result": "PASS",
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "spbuy-fraud-elan-hgb",
+      "version": "1",
+      "reference": "models:/spbuy-fraud-elan-hgb/1",
+      "candidate": "elan-hgb-v1",
+      "student": "elan",
+      "algorithm": "HistGradientBoostingClassifier",
+      "source_pr": "#359",
+      "run_id": "49774918321f4ccaac14f2dd34d555bd",
+      "logged_model_id": "m-c5b2efd31bf9463ea503842c92752abb",
+      "fitted_artifact_sha256": "4363885aeb361bd2139c1f722dfa511f773877584a237268d14701d465a9d74d",
+      "selection_precision": 0.29077842132395304,
+      "selection_recall": 0.6070139899981009,
+      "threshold": 0.5743802276295468,
+      "flags": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "spbuy-fraud-shajesh-tree",
+      "version": "1",
+      "reference": "models:/spbuy-fraud-shajesh-tree/1",
+      "candidate": "shajesh-tree-v1",
+      "student": "shajesh",
+      "algorithm": "DecisionTreeClassifier",
+      "source_pr": "#365",
+      "run_id": "98b706d480184199825fe1392e6c6dc4",
+      "logged_model_id": "m-cfb311cebeb946cf967c13ac8d512e80",
+      "fitted_artifact_sha256": "24467567fc407ddb3c3b5953f20bd6e3eb944027526f0b6c8121d749503b8982",
+      "selection_precision": 0.2772053279718522,
+      "selection_recall": 0.6284104576818383,
+      "threshold": 0.6236695006325459,
+      "flags": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "original run found and FINISHED",
+      "ok": true,
+      "detail": "FINISHED"
+    },
+    {
+      "check": "run belongs to the student",
+      "ok": true,
+      "detail": "elan"
+    },
+    {
+      "check": "run has the published selection precision and recall",
+      "ok": true,
+      "detail": "precision 0.29077842132395304, recall 0.6070139899981009"
+    },
+    {
+      "check": "exactly one logged model comes from this run",
+      "ok": true,
+      "detail": "1 found"
+    },
+    {
+      "check": "loads from its logged model and predict() returns 0/1 flags",
+      "ok": true,
+      "detail": "[0, 0, 1, 1, 1, 1]"
+    },
+    {
+      "check": "flags match the owner's published check (from its logged model)",
+      "ok": true,
+      "detail": "expected [0, 0, 1, 1, 1, 1]"
+    },
+    {
+      "check": "original run found and FINISHED",
+      "ok": true,
+      "detail": "FINISHED"
+    },
+    {
+      "check": "run belongs to the student",
+      "ok": true,
+      "detail": "shajesh"
+    },
+    {
+      "check": "run has the published selection precision and recall",
+      "ok": true,
+      "detail": "precision 0.2772053279718522, recall 0.6284104576818383"
+    },
+    {
+      "check": "exactly one logged model comes from this run",
+      "ok": true,
+      "detail": "1 found"
+    },
+    {
+      "check": "loads from its logged model and predict() returns 0/1 flags",
+      "ok": true,
+      "detail": "[0, 0, 1]"
+    },
+    {
+      "check": "flags match the owner's published check (from its logged model)",
+      "ok": true,
+      "detail": "expected [0, 0, 1]"
+    },
+    {
+      "check": "version is READY",
+      "ok": true,
+      "detail": "READY"
+    },
+    {
+      "check": "version points at the original run and logged model",
+      "ok": true,
+      "detail": "run 49774918321f4ccaac14f2dd34d555bd, source models:/m-c5b2efd31bf9463ea503842c92752abb"
+    },
+    {
+      "check": "loads by name + version and predict() returns 0/1 flags",
+      "ok": true,
+      "detail": "[0, 0, 1, 1, 1, 1]"
+    },
+    {
+      "check": "flags match the owner's published check (by name + version)",
+      "ok": true,
+      "detail": "expected [0, 0, 1, 1, 1, 1]"
+    },
+    {
+      "check": "version is READY",
+      "ok": true,
+      "detail": "READY"
+    },
+    {
+      "check": "version points at the original run and logged model",
+      "ok": true,
+      "detail": "run 98b706d480184199825fe1392e6c6dc4, source models:/m-cfb311cebeb946cf967c13ac8d512e80"
+    },
+    {
+      "check": "loads by name + version and predict() returns 0/1 flags",
+      "ok": true,
+      "detail": "[0, 0, 1]"
+    },
+    {
+      "check": "flags match the owner's published check (by name + version)",
+      "ok": true,
+      "detail": "expected [0, 0, 1]"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-25",
+  "demonstration": true,
+  "command": "python -m src.ml.runner --manifest config/model_tasks_demo.yaml --demonstration --output-dir <new-private-output>",
+  "exit_code": 1,
+  "status": "failure",
+  "seconds": 0.099856,
+  "tasks": [
+    {
+      "task_id": "first-success",
+      "status": "success",
+      "seconds": 0.06889,
+      "error": null
+    },
+    {
+      "task_id": "forced-failure",
+      "status": "failure",
+      "seconds": 0.000287,
+      "error": {
+        "code": "FORCED_DEMONSTRATION_FAILURE"
+      }
+    },
+    {
+      "task_id": "last-success",
+      "status": "success",
+      "seconds": 0.028987,
+      "error": null
+    }
+  ],
+  "environment": {
+    "python": "3.13.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "real_student_training": false,
+  "full_manifest_budget_verified": false
+}

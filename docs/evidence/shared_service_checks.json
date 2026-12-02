@@ -1,0 +1,56 @@
+{
+  "observed_date": "2026-11-25",
+  "scope": "client checks from Shajesh workspace, executed with Codex; not formal human code review or an independently performed rebuild",
+  "tracking_uri": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com",
+  "health": {
+    "status": 200,
+    "body": "OK",
+    "seconds": 0.509
+  },
+  "version": {
+    "status": 200,
+    "body": "3.18.0",
+    "seconds": 0.513
+  },
+  "shajesh_original": {
+    "run_id": "3596014efe924c20bdb286098ad4cc8d",
+    "model_uri": "models:/m-df1326a3a2114861b1b90de9ec5ac1c3",
+    "artifact_sha256": "d16266fcdef1b4b0ae64b5f80d98de6558a665845d6cd70333d8f068cc266419",
+    "status": "FINISHED",
+    "identity_metrics_hash_and_predictions_verified": true,
+    "independent_student_verification": false
+  },
+  "elan_original": {
+    "run_id": "49774918321f4ccaac14f2dd34d555bd",
+    "model_uri": "models:/m-c5b2efd31bf9463ea503842c92752abb",
+    "artifact_sha256": "4363885aeb361bd2139c1f722dfa511f773877584a237268d14701d465a9d74d",
+    "retrieval_script_commit": "f53d0830bed83ecb923583ede98982572daa5770",
+    "checks_passed": 10,
+    "checks_total": 10,
+    "exit_code": 0,
+    "temporary_working_directory": true,
+    "isolated_python": true,
+    "repository_not_on_import_path": true,
+    "aws_credentials_removed": true,
+    "synthetic_flags": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "analytics_rds_metadata": {
+    "schema": "spbuy",
+    "labelled_rows": 949872,
+    "batch_id": "base",
+    "status": "loaded",
+    "orders_rows": 949889,
+    "labels_rows": 950318,
+    "read_only": true
+  },
+  "aws_infrastructure_changes": false,
+  "registry_changes": false,
+  "analytics_database_writes": false
+}

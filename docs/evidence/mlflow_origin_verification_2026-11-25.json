@@ -1,0 +1,44 @@
+{
+  "observed_at_utc": "2026-11-25T12:00:50.492824+00:00",
+  "scope": "read-only HTTP API requests with browser Origin headers; not visual browser confirmation",
+  "tracking_uri": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200,
+      "seconds": 0.542,
+      "body": "OK"
+    },
+    {
+      "name": "version",
+      "status": 200,
+      "seconds": 0.483,
+      "body": "3.18.0"
+    },
+    {
+      "name": "runs_self",
+      "status": 200,
+      "seconds": 0.515,
+      "body": "response received; run/model contents not recorded"
+    },
+    {
+      "name": "models_self",
+      "status": 200,
+      "seconds": 0.514,
+      "body": "response received; run/model contents not recorded"
+    },
+    {
+      "name": "runs_foreign",
+      "status": 403,
+      "seconds": 0.508,
+      "body": "Cross-origin request blocked"
+    },
+    {
+      "name": "models_foreign",
+      "status": 403,
+      "seconds": 0.496,
+      "body": "Cross-origin request blocked"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,148 @@
+{
+  "execution_id": "20261129T082446Z-32d33fad",
+  "mode": "read-only existing runs",
+  "experiment_lookup_seconds": 0.6859765999979572,
+  "wall_seconds": 83.53416899999138,
+  "metadata_publication_calls": 0,
+  "artifact_upload_calls": 0,
+  "retries": 0,
+  "models": [
+    {
+      "task": "veron-v1",
+      "run_id": "55c6fb2a0118457c98bcc2636303c31d",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.27697299999999814,
+        "metadata_readback": 0.2751384000002872,
+        "model_linkage_lookup": 0.26759339999989606,
+        "linked_model_download_and_load": 4.827642299991567,
+        "original_download": 1.404137499994249,
+        "original_hash": 0.0013281999999890104,
+        "fresh_process_reload": 2.0276390999933938
+      },
+      "elapsed": 9.0976992000069
+    },
+    {
+      "task": "elan-v1",
+      "run_id": "10d78a3dcf594b70bc1c4fbf292072a5",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.27425509999739006,
+        "metadata_readback": 0.2701268999953754,
+        "model_linkage_lookup": 0.2644953999988502,
+        "linked_model_download_and_load": 6.345075700010057,
+        "original_download": 2.6546449000015855,
+        "original_hash": 0.005091200000606477,
+        "fresh_process_reload": 1.8937027000065427
+      },
+      "elapsed": 11.7308875000017
+    },
+    {
+      "task": "titus-v1",
+      "run_id": "92a9ef3d2e544c87b100dc39529a68ea",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.27570949999790173,
+        "metadata_readback": 0.269959099998232,
+        "model_linkage_lookup": 0.26623059999838006,
+        "linked_model_download_and_load": 5.253526200001943,
+        "original_download": 1.8996029999980237,
+        "original_hash": 0.004628899987437762,
+        "fresh_process_reload": 1.8493122999934712
+      },
+      "elapsed": 9.831084200006444
+    },
+    {
+      "task": "shajesh-v1",
+      "run_id": "0feddd9765154a32874d70b13ebbddd6",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.2734704000031343,
+        "metadata_readback": 0.270816600008402,
+        "model_linkage_lookup": 0.26495849998900667,
+        "linked_model_download_and_load": 4.316290600007051,
+        "original_download": 1.4199844999966444,
+        "original_hash": 0.005597099996521138,
+        "fresh_process_reload": 1.7395459999970626
+      },
+      "elapsed": 8.302620800008299
+    },
+    {
+      "task": "elan-v2",
+      "run_id": "cede1357fb36451283a0ab57f7717b9d",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.2800472999952035,
+        "metadata_readback": 0.27161109998996835,
+        "model_linkage_lookup": 0.26794279999739956,
+        "linked_model_download_and_load": 5.412637500005076,
+        "original_download": 2.613403199997265,
+        "original_hash": 0.005171899989363737,
+        "fresh_process_reload": 1.908403499997803
+      },
+      "elapsed": 10.778925100006745
+    },
+    {
+      "task": "veron-v2",
+      "run_id": "e158df74098c48a8919808d9ca3056cb",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.2756091000046581,
+        "metadata_readback": 0.27759930001047906,
+        "model_linkage_lookup": 0.26601669999945443,
+        "linked_model_download_and_load": 4.481784100004006,
+        "original_download": 1.3701394999952754,
+        "original_hash": 0.00474259999464266,
+        "fresh_process_reload": 1.8884433999919565
+      },
+      "elapsed": 8.575123299990082
+    },
+    {
+      "task": "titus-v2",
+      "run_id": "5fe5fdcd6dbd4c77bc0a82f420cb8ff3",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.27702619999763556,
+        "metadata_readback": 0.2707366999966325,
+        "model_linkage_lookup": 0.26610539999092,
+        "linked_model_download_and_load": 7.071066699994844,
+        "original_download": 2.573161699998309,
+        "original_hash": 0.01384120000875555,
+        "fresh_process_reload": 1.9005173000041395
+      },
+      "elapsed": 12.3892552999896
+    },
+    {
+      "task": "shajesh-v2",
+      "run_id": "0b9831ceb0084d2f9e16c14444f7f8a6",
+      "status": "success",
+      "phases": {
+        "identity_lookup": 0.2757311000023037,
+        "metadata_readback": 0.2777210000058403,
+        "model_linkage_lookup": 0.2669179000076838,
+        "linked_model_download_and_load": 6.052711599986651,
+        "original_download": 3.3185083999997005,
+        "original_hash": 0.009504100002232008,
+        "fresh_process_reload": 1.923635600003763
+      },
+      "elapsed": 12.142258800013224
+    }
+  ],
+  "phase_totals": {
+    "identity_lookup": 2.208821699998225,
+    "metadata_readback": 2.183709100005217,
+    "model_linkage_lookup": 2.1302606999815907,
+    "linked_model_download_and_load": 43.760734700001194,
+    "original_download": 17.253582699981052,
+    "original_hash": 0.04990519997954834,
+    "fresh_process_reload": 15.131199899988133
+  },
+  "post_load_state_from_existing_receipt": {
+    "status": "loaded",
+    "post_load": "done",
+    "already_recorded": false,
+    "dataset_version": "base+practice_perf_n969872_447e327604d7"
+  },
+  "new_database_state_write": false,
+  "date_sgt": "2026-11-29"
+}

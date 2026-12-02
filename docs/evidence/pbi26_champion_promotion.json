@@ -1,0 +1,169 @@
+{
+  "dry_run": false,
+  "alias": "champion",
+  "name": "spbuy-fraud-elan-hgb",
+  "version": "2",
+  "run_id": "dbde01e5547749c3bcecf7d29432b3b4",
+  "model_uri": "models:/spbuy-fraud-elan-hgb@champion",
+  "version_uri": "models:/spbuy-fraud-elan-hgb/2",
+  "decision": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/200#issuecomment-7258381385",
+  "previous_champion": {
+    "name": "spbuy-fraud-elan-hgb",
+    "version": "1",
+    "run_id": "49774918321f4ccaac14f2dd34d555bd"
+  },
+  "retired": [],
+  "rollback": "rerun with --name spbuy-fraud-elan-hgb --version 1 --run-id 49774918321f4ccaac14f2dd34d555bd",
+  "probe_flags": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "checks": [
+    {
+      "check": "version exists and is READY",
+      "ok": true,
+      "detail": "status READY"
+    },
+    {
+      "check": "version comes from the approved run",
+      "ok": true,
+      "detail": "registry run dbde01e5547749c3bcecf7d29432b3b4"
+    },
+    {
+      "check": "probe contains at least one row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "one flag per probe row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "flags match the owner's evidence (threshold applied in predict)",
+      "ok": true,
+      "detail": "got [0, 0, 1, 1, 1, 1]"
+    },
+    {
+      "check": "@champion resolves to the chosen version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "@champion resolves to the approved run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "one flag per probe row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "loads by alias and by version with identical flags",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "registered_tags": {
+    "pbi": "26",
+    "rank": "1",
+    "candidate": "elan-hgb-v2",
+    "student": "elan",
+    "algorithm": "HistGradientBoostingClassifier",
+    "source_run_id": "dbde01e5547749c3bcecf7d29432b3b4",
+    "logged_model_id": "m-93f1a4fae5474148b684442c6b0fee58",
+    "source_pr": "369",
+    "fitted_artifact_sha256": "a3f3e3e82cfade604c6d996aad4893809fbe47d80d1d128892fc0a2410f0f61a",
+    "selection_precision": "0.29100255505535955",
+    "selection_recall": "0.6056213205038932",
+    "threshold": "0.576293",
+    "reference": "base_selection_val_v1",
+    "decision": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/200#issuecomment-7258381385"
+  },
+  "original_logged_model": {
+    "uri": "models:/m-93f1a4fae5474148b684442c6b0fee58",
+    "flags": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "scores": [
+      0.102605,
+      0.545554,
+      0.939275,
+      0.893233,
+      0.778646,
+      0.953032
+    ]
+  },
+  "finalists": [
+    {
+      "uri": "models:/spbuy-fraud-elan-hgb/2",
+      "flags": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": [
+        0.102605,
+        0.545554,
+        0.939275,
+        0.893233,
+        0.778646,
+        0.953032
+      ]
+    },
+    {
+      "uri": "models:/spbuy-fraud-elan-hgb/1",
+      "flags": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": [
+        0.096939,
+        0.562186,
+        0.893177,
+        0.797754,
+        0.784446,
+        0.940819
+      ]
+    }
+  ],
+  "verified_at": "2026-11-29T23:57:05.160451+08:00",
+  "alias_readback": {
+    "uri": "models:/spbuy-fraud-elan-hgb@champion",
+    "flags": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "scores": [
+      0.102605,
+      0.545554,
+      0.939275,
+      0.893233,
+      0.778646,
+      0.953032
+    ]
+  },
+  "issue_receipt": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/199#issuecomment-7258501451",
+  "python_version_warning": "The model was saved on Python 3.14.6 and loaded on Python 3.12.14. All probes matched."
+}

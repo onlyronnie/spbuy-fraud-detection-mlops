@@ -1,0 +1,146 @@
+{
+  "api": "http://127.0.0.1:61211/api",
+  "runs": [
+    {
+      "mode": "baseline",
+      "id": "b9c725f2-32ad-4a49-835b-1737c419ba6c",
+      "deployment_id": "1647a6bf-71d8-4d6e-a345-9b9cc5ba7403",
+      "state": "Completed",
+      "command_seconds": 42.46107019999181,
+      "flow_seconds": 37.113482,
+      "tasks": [
+        {
+          "name": "frequency-collection-fec",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "association-value-709",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "tenure-country-4c2",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "Read current RDS groups-82b",
+          "state": "Completed",
+          "run_count": 1
+        }
+      ],
+      "output": {
+        "database": "spbuy",
+        "query_seconds": 35.081,
+        "orders": 949872,
+        "fraud": 104422,
+        "invalid_labels": 0,
+        "analyses": [
+          {
+            "analysis": "tenure-country",
+            "groups": 34,
+            "sparse_groups": 7,
+            "orders": 949872,
+            "fraud": 104422
+          },
+          {
+            "analysis": "association-value",
+            "groups": 90,
+            "sparse_groups": 11,
+            "orders": 949872,
+            "fraud": 104422
+          },
+          {
+            "analysis": "frequency-collection",
+            "groups": 10,
+            "sparse_groups": 0,
+            "orders": 949872,
+            "fraud": 104422
+          }
+        ]
+      }
+    },
+    {
+      "mode": "outage",
+      "id": "56c08eff-1a86-44ee-aea3-c2f24d36aa27",
+      "deployment_id": "1647a6bf-71d8-4d6e-a345-9b9cc5ba7403",
+      "state": "Failed",
+      "command_seconds": 18.38491479998629,
+      "flow_seconds": 12.526585,
+      "tasks": [
+        {
+          "name": "Read current RDS groups-228",
+          "state": "Failed",
+          "run_count": 2
+        }
+      ]
+    },
+    {
+      "mode": "recovered",
+      "id": "ac1248bb-1d35-4b6d-97c4-bc9f3f1067e1",
+      "deployment_id": "1647a6bf-71d8-4d6e-a345-9b9cc5ba7403",
+      "state": "Completed",
+      "command_seconds": 36.05288849999488,
+      "flow_seconds": 30.663721,
+      "tasks": [
+        {
+          "name": "frequency-collection-efc",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "association-value-b02",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "tenure-country-0de",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "Read current RDS groups-996",
+          "state": "Completed",
+          "run_count": 1
+        }
+      ],
+      "output": {
+        "database": "spbuy",
+        "query_seconds": 28.76,
+        "orders": 949872,
+        "fraud": 104422,
+        "invalid_labels": 0,
+        "analyses": [
+          {
+            "analysis": "tenure-country",
+            "groups": 34,
+            "sparse_groups": 7,
+            "orders": 949872,
+            "fraud": 104422
+          },
+          {
+            "analysis": "association-value",
+            "groups": 90,
+            "sparse_groups": 11,
+            "orders": 949872,
+            "fraud": 104422
+          },
+          {
+            "analysis": "frequency-collection",
+            "groups": 10,
+            "sparse_groups": 0,
+            "orders": 949872,
+            "fraud": 104422
+          }
+        ]
+      }
+    }
+  ],
+  "server_pid": 21608,
+  "prefect_version": "3.9.5",
+  "baseline_and_recovery_csvs_equal": true,
+  "database_failure_mysql_code": 2003,
+  "deployment_and_task_states_source": "Local Prefect API",
+  "ui_screenshots_captured": false
+}

@@ -1,0 +1,248 @@
+{
+  "api": "http://127.0.0.1:52038/api",
+  "runs": [
+    {
+      "mode": "before",
+      "id": "2d2c198d-c2fd-4752-a771-42c6e7a71cc9",
+      "deployment_id": "2ec43ecc-ee59-4363-bb9e-f2f3ce758264",
+      "state": "Completed",
+      "command_seconds": 33.929919999995036,
+      "flow_seconds": 28.234703,
+      "tasks": [
+        {
+          "name": "frequency-collection-9b4",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "association-value-72f",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "tenure-country-4d6",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "Read current RDS groups-3dd",
+          "state": "Completed",
+          "run_count": 1
+        }
+      ],
+      "output": {
+        "database": "spbuy_rehearsal_shajesh_analytics_20261129092029",
+        "query_seconds": 26.292,
+        "orders": 949872,
+        "fraud": 104422,
+        "invalid_labels": 0,
+        "analyses": [
+          {
+            "analysis": "tenure-country",
+            "groups": 34,
+            "sparse_groups": 7,
+            "orders": 949872,
+            "fraud": 104422
+          },
+          {
+            "analysis": "association-value",
+            "groups": 90,
+            "sparse_groups": 11,
+            "orders": 949872,
+            "fraud": 104422
+          },
+          {
+            "analysis": "frequency-collection",
+            "groups": 10,
+            "sparse_groups": 0,
+            "orders": 949872,
+            "fraud": 104422
+          }
+        ]
+      }
+    },
+    {
+      "mode": "after",
+      "id": "f7a163b7-3065-4bae-8117-a201c758ae71",
+      "deployment_id": "2ec43ecc-ee59-4363-bb9e-f2f3ce758264",
+      "state": "Completed",
+      "command_seconds": 31.14030630000343,
+      "flow_seconds": 25.88906,
+      "tasks": [
+        {
+          "name": "frequency-collection-99c",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "association-value-a2c",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "tenure-country-d91",
+          "state": "Completed",
+          "run_count": 1
+        },
+        {
+          "name": "Read current RDS groups-b25",
+          "state": "Completed",
+          "run_count": 1
+        }
+      ],
+      "output": {
+        "database": "spbuy_rehearsal_shajesh_analytics_20261129092029",
+        "query_seconds": 23.813,
+        "orders": 950072,
+        "fraud": 104442,
+        "invalid_labels": 0,
+        "analyses": [
+          {
+            "analysis": "tenure-country",
+            "groups": 34,
+            "sparse_groups": 7,
+            "orders": 950072,
+            "fraud": 104442
+          },
+          {
+            "analysis": "association-value",
+            "groups": 90,
+            "sparse_groups": 11,
+            "orders": 950072,
+            "fraud": 104442
+          },
+          {
+            "analysis": "frequency-collection",
+            "groups": 10,
+            "sparse_groups": 0,
+            "orders": 950072,
+            "fraud": 104442
+          }
+        ]
+      }
+    }
+  ],
+  "setup": {
+    "schema": "spbuy_rehearsal_shajesh_analytics_20261129092029",
+    "source_count": 949872,
+    "source_fraud": 104422,
+    "setup_seconds": 121.61277910000354
+  },
+  "server_pid": 53116,
+  "practice_file_sha256": {
+    "customers_practice_valid.csv": "936e2e40c660020b40f09798c89eadb3ddc71857a83bc0bd537e791d250b6f2b",
+    "labels_practice_valid.csv": "ad659bc86c4737141204a4bba7114b100455e53c6691fc39f847da313d0325b1",
+    "orders_practice_valid.csv": "577c716e38fd881d7fdc394317eeb2ea8188f7bc1bfbe39785e3e91ae5c9f291"
+  },
+  "freshness_driver_exit": 1,
+  "freshness_driver_reason": "All three CSVs changed and all three PNGs were rendered again; original assertion incorrectly required three changed image hashes",
+  "outputs": {
+    "tenure-country": {
+      "csv_changed": true,
+      "original_png_changed": false,
+      "original_png_regenerated": true,
+      "rendered_caption_png_before": "e72ddbebf927392214cc0d00c2b954e90a41a92f42acd4dcb0571f712333cd5c",
+      "rendered_caption_png_after": "3c17465bbdc929cf78f509d8ca575f01adf94f4f39d2f42ed26f60fa3b65db63"
+    },
+    "association-value": {
+      "csv_changed": true,
+      "original_png_changed": true,
+      "original_png_regenerated": true,
+      "rendered_caption_png_before": "4f6623909331203b65ef71a588b9433568792e821a1cf188a4b0e89d01193c03",
+      "rendered_caption_png_after": "9cb605df9e83a9541168979b4f295d1fc3b9239a458d419ef2782770132f068d"
+    },
+    "frequency-collection": {
+      "csv_changed": true,
+      "original_png_changed": false,
+      "original_png_regenerated": true,
+      "rendered_caption_png_before": "ebeb38cb690d17b9474b285b969884adb2133941580f860e85410b4c362c034a",
+      "rendered_caption_png_after": "0bb6dba4bea158d9d651de22197303e6d6ddc351f7a7b5e1cf859f4cbf74d8ff"
+    }
+  },
+  "render_only_recheck": "Identical current chart code applied to the saved before/after aggregate CSVs; no new RDS query, load or fit",
+  "retained_evidence_recheck": {
+    "run_ids": [
+      "2d2c198d-c2fd-4752-a771-42c6e7a71cc9",
+      "f7a163b7-3065-4bae-8117-a201c758ae71"
+    ],
+    "deployment_id": "2ec43ecc-ee59-4363-bb9e-f2f3ce758264",
+    "source_deltas": {
+      "orders": 200,
+      "fraud": 20
+    },
+    "analyses": {
+      "tenure-country": [
+        {
+          "run_id": "2d2c198d-c2fd-4752-a771-42c6e7a71cc9",
+          "totals": {
+            "orders": 949872,
+            "fraud": 104422,
+            "invalid_labels": 0
+          },
+          "saved_table_sha256": "ed2ee111bab92ddbba974aeae29f64836666870d0972e37fdbce063bf6cdd91a",
+          "saved_chart_sha256": "ed8734e4310825cb51f6f631056e527aa489caee4c7ace7718761daacb408b3a",
+          "render_from_saved_table_sha256": "7c6709801a45f8b07ddfb24ed22f3851d688d93150fa794c2019bf3edaec1ac5"
+        },
+        {
+          "run_id": "f7a163b7-3065-4bae-8117-a201c758ae71",
+          "totals": {
+            "orders": 950072,
+            "fraud": 104442,
+            "invalid_labels": 0
+          },
+          "saved_table_sha256": "b0c1aa210d7a0df281bc5f5cee92d362bfe6b96926dda41440eec8b27046d3d5",
+          "saved_chart_sha256": "ed8734e4310825cb51f6f631056e527aa489caee4c7ace7718761daacb408b3a",
+          "render_from_saved_table_sha256": "5aff98bee4547ec04e4978f641458dfebf23a4dcfe77cd2378bbdb5b36d30352"
+        }
+      ],
+      "association-value": [
+        {
+          "run_id": "2d2c198d-c2fd-4752-a771-42c6e7a71cc9",
+          "totals": {
+            "orders": 949872,
+            "fraud": 104422,
+            "invalid_labels": 0
+          },
+          "saved_table_sha256": "1ae8da958591f1e8ba9304019b7d6a18a146340af7ab941c9af960e7ea897b82",
+          "saved_chart_sha256": "1bba323e42ade10406a52398fa547b1d5bf4c46a1d94e30481d8beb96a91b0a8",
+          "render_from_saved_table_sha256": "00c9cd96ff5feaa7154e5da4605fbf4c0cfd4f92873ebe301af68ef7da0a8104"
+        },
+        {
+          "run_id": "f7a163b7-3065-4bae-8117-a201c758ae71",
+          "totals": {
+            "orders": 950072,
+            "fraud": 104442,
+            "invalid_labels": 0
+          },
+          "saved_table_sha256": "55ceaa203cc7b02ca31855b893079b362f5f401e1cb558a43c5e64c3d5a2507b",
+          "saved_chart_sha256": "ef915f23de3cb9d84d46d7bbb0f4469940e3be5e51c1f63d1050513d1820e008",
+          "render_from_saved_table_sha256": "094d26db49803132312a8de105499eec901fa2e02490ec1e2e662d4cea46dfca"
+        }
+      ],
+      "frequency-collection": [
+        {
+          "run_id": "2d2c198d-c2fd-4752-a771-42c6e7a71cc9",
+          "totals": {
+            "orders": 949872,
+            "fraud": 104422,
+            "invalid_labels": 0
+          },
+          "saved_table_sha256": "e0243a07893ea24b7c8b5dec37611acdc8b316fb66406d72e3cb4ac1ac1fb89c",
+          "saved_chart_sha256": "254378d10cd32973d1441c5cbaf079f39fac5b6f61015869430608b11397aa9b",
+          "render_from_saved_table_sha256": "15f840bfd3efca2ce33303e7fbb3e98e5fbf68703021d688a0edec21f194a000"
+        },
+        {
+          "run_id": "f7a163b7-3065-4bae-8117-a201c758ae71",
+          "totals": {
+            "orders": 950072,
+            "fraud": 104442,
+            "invalid_labels": 0
+          },
+          "saved_table_sha256": "0bf5de2f9dfffd96e0ff3fe7945edf8f5e8f4cd48295f85ae03f8e69d2f1796d",
+          "saved_chart_sha256": "254378d10cd32973d1441c5cbaf079f39fac5b6f61015869430608b11397aa9b",
+          "render_from_saved_table_sha256": "78b68867d7142899e91e83baf06708ad3ad599ad51a82926e205ff27e2b6c7c4"
+        }
+      ]
+    }
+  }
+}

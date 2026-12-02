@@ -1,0 +1,7 @@
+Rows used: 949,872 of 949,872 (left out: missing or unrecognised mobile_verified, or missing payment_method: 0)
+Verified:   104,348/949,233 fraud = 11.0%
+Unverified: 74/639 fraud = 11.6% (0.07% of orders)
+Groups with enough data (>= 30 unverified and >= 100 verified orders): 7 of 44
+Clear gaps (unverified rate clearly above verified): 1
+Review priorities (clear gaps, biggest first):
+  HIGH: PK / payment on delivery: unverified 43.0% (34/79) vs verified 26.7% (93,010) = +16.3 pp

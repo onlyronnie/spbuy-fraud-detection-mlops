@@ -1,0 +1,53 @@
+{
+  "data": "base_train_v1 out-of-fold, 5 customer-grouped folds; selection and final test not read",
+  "changed_setting": {
+    "min_samples_leaf": 200
+  },
+  "v1": {
+    "threshold": 0.5743802276295468,
+    "precision": 0.28862044977277307,
+    "recall": 0.6076571397284275,
+    "f1": 0.39135705060674314,
+    "false_positives": 109418,
+    "true_positives": 44393,
+    "false_negatives": 28663,
+    "true_negatives": 483012,
+    "flagged_rate": 0.23112582383401004,
+    "worst_fold_recall": 0.6000135336310732,
+    "auc_overall": 0.7859997381415951,
+    "auc_within_country": {
+      "BD": 0.6837587142147409,
+      "MY": 0.6769562270970952,
+      "PH": 0.6018851542714097,
+      "PK": 0.6746158574557362,
+      "TH": 0.7486480830982443
+    },
+    "seconds": 20.0
+  },
+  "v2": {
+    "threshold": 0.576293147187816,
+    "precision": 0.28881437593593334,
+    "recall": 0.6071917433201928,
+    "f1": 0.3914386311693125,
+    "false_positives": 109231,
+    "true_positives": 44359,
+    "false_negatives": 28697,
+    "true_negatives": 483199,
+    "flagged_rate": 0.2307937357059352,
+    "worst_fold_recall": 0.6002165380971715,
+    "auc_overall": 0.7861995006166056,
+    "auc_within_country": {
+      "BD": 0.6846760491968419,
+      "MY": 0.6773671766282843,
+      "PH": 0.6030950506776621,
+      "PK": 0.6749812251351726,
+      "TH": 0.7477269663184547
+    },
+    "seconds": 20.4
+  },
+  "gate": {
+    "precision_beats_v1": true,
+    "ph_auc_beats_v1": true,
+    "passed": true
+  }
+}

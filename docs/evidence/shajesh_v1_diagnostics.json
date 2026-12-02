@@ -1,0 +1,92 @@
+{
+  "scope": "base_selection_val_v1 only; fixed V1 threshold; no final-test input",
+  "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "model_version": "shajesh-tree-v1",
+  "artifact_sha256": "24467567fc407ddb3c3b5953f20bd6e3eb944027526f0b6c8121d749503b8982",
+  "prediction_sha256": "c2c2b1010395dae94d00c3d5bcc6f523bbd6167c621e6380dd71addca6c32a09",
+  "rows": 142034,
+  "threshold": 0.6236695006325459,
+  "metrics": {
+    "precision": 0.2772053279718522,
+    "recall": 0.6284104576818383,
+    "f1": 0.3847077972407379,
+    "true_negatives": 100353,
+    "false_positives": 25884,
+    "false_negatives": 5870,
+    "true_positives": 9927
+  },
+  "country_slices": [
+    {
+      "country_code": "BD",
+      "rows": 9101,
+      "fraud_rows": 2741,
+      "precision": 0.3134971468498894,
+      "recall": 0.9821233126596133,
+      "f1": 0.4752824858757062,
+      "true_negatives": 465,
+      "false_positives": 5895,
+      "false_negatives": 49,
+      "true_positives": 2692
+    },
+    {
+      "country_code": "MY",
+      "rows": 53792,
+      "fraud_rows": 2134,
+      "precision": 0.5771670190274841,
+      "recall": 0.12792877225866917,
+      "f1": 0.2094361334867664,
+      "true_negatives": 51458,
+      "false_positives": 200,
+      "false_negatives": 1861,
+      "true_positives": 273
+    },
+    {
+      "country_code": "PH",
+      "rows": 41850,
+      "fraud_rows": 3575,
+      "precision": 0.3380281690140845,
+      "recall": 0.013426573426573427,
+      "f1": 0.0258272800645682,
+      "true_negatives": 38181,
+      "false_positives": 94,
+      "false_negatives": 3527,
+      "true_positives": 48
+    },
+    {
+      "country_code": "PK",
+      "rows": 27670,
+      "fraud_rows": 6740,
+      "precision": 0.2568055982774531,
+      "recall": 0.9909495548961424,
+      "f1": 0.40790277268840847,
+      "true_negatives": 1601,
+      "false_positives": 19329,
+      "false_negatives": 61,
+      "true_positives": 6679
+    },
+    {
+      "country_code": "TH",
+      "rows": 9621,
+      "fraud_rows": 607,
+      "precision": 0.3910149750415973,
+      "recall": 0.3871499176276771,
+      "f1": 0.3890728476821192,
+      "true_negatives": 8648,
+      "false_positives": 366,
+      "false_negatives": 372,
+      "true_positives": 235
+    }
+  ],
+  "flagged_rows": 35811,
+  "within_0_01_of_threshold": 7257,
+  "private_example_rows": 10,
+  "final_test_opened": false,
+  "grouped_impurity_importance": {
+    "log_order_value": 0.18311756481309527,
+    "order_value_per_item": 0.014186412749264068,
+    "payment_method": 0.043830208943996286,
+    "collect_type": 0.024217834470779114,
+    "country_code": 0.7346479790228654
+  },
+  "importance_caveat": "in-sample impurity decrease; not causal, not a held-out performance measure"
+}

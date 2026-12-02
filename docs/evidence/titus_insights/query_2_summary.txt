@@ -1,0 +1,20 @@
+Rows used: 905,928 of 949,872 (left out: customers with no orders in 50 days, missing values, or flagged invalid numbers: 43,944)
+Cancellation rate 0%: 60,384/645,453 = 9.4% fraud
+Cancellation rate 0-5%: 10,013/142,501 = 7.0% fraud
+Cancellation rate 5-15%: 11,519/87,099 = 13.2% fraud
+Cancellation rate >15%: 8,900/30,875 = 28.8% fraud
+Order value <=3: 24,971/203,648 = 12.3% fraud
+Order value 3-6: 26,524/298,276 = 8.9% fraud
+Order value 6-10: 19,473/236,523 = 8.2% fraud
+Order value 10-20: 13,727/135,142 = 10.2% fraud
+Order value >20: 6,121/32,339 = 18.9% fraud
+Fraud rate is higher at '>15%' than at '0%' cancellation in 5 of 5 order-value bands (bands with >= 100 orders in both)
+Review rule: customers' cancellation-rate x order-value groups at >= 20.05% fraud (2x overall 10.02%), >= 100 orders, cap 30,000 orders
+Qualifying groups: 6 | in queue: 4 | left out by cap: 2
+Queue: 27,771 orders (3.1% of the 905,928 orders used) catch 8,134 fraud = 29.3% hit rate, 9.0% of the 90,816 fraud cases used
+  - cancel >15% / value >20: 34.14% (225/659)
+  - cancel >15% / value <=3: 31.49% (3,908/12,410)
+  - cancel >15% / value 3-6: 28.40% (2,630/9,262)
+  - cancel >15% / value 6-10: 25.20% (1,371/5,440)
+  - LEFT OUT (cap): cancel >15% / value 10-20: 24.68% (766/3,104)
+  - LEFT OUT (cap): cancel 5-15% / value >20: 23.35% (466/1,996)

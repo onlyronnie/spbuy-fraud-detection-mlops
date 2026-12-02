@@ -1,0 +1,22 @@
+{
+  "observed_date": "2026-11-25",
+  "source": "actual analytics RDS/PBI-32 reader via compressed shared helper",
+  "read_only": true,
+  "dataset_version": "base_n949872_2d4cfc39f0d4",
+  "rows": 949872,
+  "loaded_batches": {
+    "base": 949872
+  },
+  "partition_checks": {
+    "cumulative_rows": 949872,
+    "training_rows": 665486,
+    "selection_rows": 142034,
+    "excluded_from_fitting": 284386,
+    "new_validation_group_orders_not_scored": 0,
+    "final_test_reference_opened": false
+  },
+  "fetch_check_and_partition_seconds": 74.440234,
+  "validation_reuse_ledger_verified": false,
+  "model_training_performed": false,
+  "database_writes": false
+}

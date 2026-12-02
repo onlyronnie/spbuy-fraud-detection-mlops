@@ -1,0 +1,48 @@
+{
+  "data": "base_train_v1 out-of-fold only; selection and final test not loaded",
+  "train_rows": 665486,
+  "target_recall": 0.61,
+  "candidates": {
+    "neural_network_mlp": {
+      "precision": 0.2858691538426998,
+      "recall": 0.6100114980289093,
+      "f1": 0.38930067394922013,
+      "pr_auc": 0.3515749289865819,
+      "flagged_rate": 0.2342543644794932,
+      "true_negatives": 481102,
+      "false_positives": 111328,
+      "false_negatives": 28491,
+      "true_positives": 44565,
+      "threshold": 0.14954333078511767,
+      "seconds_5_folds": 42.8
+    },
+    "random_forest": {
+      "precision": 0.2840507845861643,
+      "recall": 0.6100388742882172,
+      "f1": 0.3876166537655357,
+      "pr_auc": 0.3484548423303614,
+      "flagged_rate": 0.23576453899856645,
+      "true_negatives": 480099,
+      "false_positives": 112331,
+      "false_negatives": 28489,
+      "true_positives": 44567,
+      "threshold": 0.16503143874160162,
+      "seconds_5_folds": 35.6
+    },
+    "gaussian_naive_bayes": {
+      "precision": 0.22162269686948305,
+      "recall": 0.6100114980289093,
+      "f1": 0.325124662126424,
+      "pr_auc": 0.21865804271380626,
+      "flagged_rate": 0.30216263001776145,
+      "true_negatives": 435910,
+      "false_positives": 156520,
+      "false_negatives": 28491,
+      "true_positives": 44565,
+      "threshold": 0.7869748277861314,
+      "seconds_5_folds": 6.1
+    }
+  },
+  "highest_precision": "neural_network_mlp",
+  "chosen_by_rule": "neural_network_mlp"
+}

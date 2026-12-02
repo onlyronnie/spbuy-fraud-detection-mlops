@@ -1,0 +1,252 @@
+{
+  "mode": "offline redraw of saved Prefect aggregate outputs",
+  "source_flow_run_id": "fb5bfad1-7884-492d-ba2f-e363bd217a2b",
+  "source_table_sha256": {
+    "tenure-country": "ed2ee111bab92ddbba974aeae29f64836666870d0972e37fdbce063bf6cdd91a",
+    "association-value": "1ae8da958591f1e8ba9304019b7d6a18a146340af7ab941c9af960e7ea897b82",
+    "frequency-collection": "e0243a07893ea24b7c8b5dec37611acdc8b316fb66406d72e3cb4ac1ac1fb89c"
+  },
+  "detail_chart_sha256": {
+    "association-value-PK.png": "a06d56da4028e30fbe254208e817f10b474b03c5e95ff79055261fb336466e8a"
+  },
+  "fresh_rds_query": false,
+  "seconds": 0.921,
+  "analyses": [
+    {
+      "analysis": "tenure-country",
+      "groups": 34,
+      "sparse_groups": 7,
+      "orders": 949872,
+      "fraud": 104422,
+      "valid_labels": 949872,
+      "supported_results": [
+        {
+          "country": "PH",
+          "tenure": "0",
+          "orders": 3117,
+          "fraud": 2431,
+          "valid_labels": 3117,
+          "fraud_rate": 0.779916586461341
+        },
+        {
+          "country": "BD",
+          "tenure": "0",
+          "orders": 931,
+          "fraud": 658,
+          "valid_labels": 931,
+          "fraud_rate": 0.706766917293233
+        },
+        {
+          "country": "PK",
+          "tenure": "8\u201330",
+          "orders": 4239,
+          "fraud": 2195,
+          "valid_labels": 4239,
+          "fraud_rate": 0.5178108044350083
+        },
+        {
+          "country": "PH",
+          "tenure": "8\u201330",
+          "orders": 5981,
+          "fraud": 3088,
+          "valid_labels": 5981,
+          "fraud_rate": 0.5163016218023742
+        },
+        {
+          "country": "BD",
+          "tenure": "1\u20137",
+          "orders": 833,
+          "fraud": 428,
+          "valid_labels": 833,
+          "fraud_rate": 0.5138055222088835
+        },
+        {
+          "country": "PH",
+          "tenure": "1\u20137",
+          "orders": 3240,
+          "fraud": 1639,
+          "valid_labels": 3240,
+          "fraud_rate": 0.5058641975308642
+        },
+        {
+          "country": "BD",
+          "tenure": "8\u201330",
+          "orders": 1375,
+          "fraud": 695,
+          "valid_labels": 1375,
+          "fraud_rate": 0.5054545454545455
+        },
+        {
+          "country": "PK",
+          "tenure": "1\u20137",
+          "orders": 4504,
+          "fraud": 2083,
+          "valid_labels": 4504,
+          "fraud_rate": 0.46247779751332146
+        }
+      ],
+      "table_sha256": "ed2ee111bab92ddbba974aeae29f64836666870d0972e37fdbce063bf6cdd91a",
+      "chart_sha256": "3e933d08df44e540daa04875072b43e1d37033dccb248d4db323c125cfec6449"
+    },
+    {
+      "analysis": "association-value",
+      "groups": 90,
+      "sparse_groups": 11,
+      "orders": 949872,
+      "fraud": 104422,
+      "valid_labels": 949872,
+      "supported_results": [
+        {
+          "country": "PK",
+          "value_sgd": "20\u2013<50",
+          "associated": "6+",
+          "orders": 270,
+          "fraud": 203,
+          "valid_labels": 270,
+          "fraud_rate": 0.7518518518518519
+        },
+        {
+          "country": "PK",
+          "value_sgd": "10\u2013<20",
+          "associated": "6+",
+          "orders": 959,
+          "fraud": 651,
+          "valid_labels": 959,
+          "fraud_rate": 0.6788321167883211
+        },
+        {
+          "country": "MY",
+          "value_sgd": "50+",
+          "associated": "1",
+          "orders": 270,
+          "fraud": 183,
+          "valid_labels": 270,
+          "fraud_rate": 0.6777777777777778
+        },
+        {
+          "country": "TH",
+          "value_sgd": "20\u2013<50",
+          "associated": "6+",
+          "orders": 102,
+          "fraud": 65,
+          "valid_labels": 102,
+          "fraud_rate": 0.6372549019607843
+        },
+        {
+          "country": "MY",
+          "value_sgd": "50+",
+          "associated": "2\u20135",
+          "orders": 266,
+          "fraud": 164,
+          "valid_labels": 266,
+          "fraud_rate": 0.6165413533834586
+        },
+        {
+          "country": "PK",
+          "value_sgd": "5\u2013<10",
+          "associated": "6+",
+          "orders": 3361,
+          "fraud": 2043,
+          "valid_labels": 3361,
+          "fraud_rate": 0.6078548051175245
+        },
+        {
+          "country": "TH",
+          "value_sgd": "50+",
+          "associated": "1",
+          "orders": 134,
+          "fraud": 78,
+          "valid_labels": 134,
+          "fraud_rate": 0.582089552238806
+        },
+        {
+          "country": "BD",
+          "value_sgd": "20\u2013<50",
+          "associated": "2\u20135",
+          "orders": 290,
+          "fraud": 165,
+          "valid_labels": 290,
+          "fraud_rate": 0.5689655172413793
+        }
+      ],
+      "table_sha256": "1ae8da958591f1e8ba9304019b7d6a18a146340af7ab941c9af960e7ea897b82",
+      "chart_sha256": "0cde82c94455c8d82867f05c03d10af94b0fb680b9ecc80a95740213a386d880"
+    },
+    {
+      "analysis": "frequency-collection",
+      "groups": 10,
+      "sparse_groups": 0,
+      "orders": 949872,
+      "fraud": 104422,
+      "valid_labels": 949872,
+      "supported_results": [
+        {
+          "collection": "pickup",
+          "frequency": "0",
+          "orders": 1092,
+          "fraud": 668,
+          "valid_labels": 1092,
+          "fraud_rate": 0.6117216117216118
+        },
+        {
+          "collection": "pickup",
+          "frequency": "1",
+          "orders": 621,
+          "fraud": 320,
+          "valid_labels": 621,
+          "fraud_rate": 0.5152979066022544
+        },
+        {
+          "collection": "pickup",
+          "frequency": "2\u20135",
+          "orders": 1572,
+          "fraud": 694,
+          "valid_labels": 1572,
+          "fraud_rate": 0.44147582697201015
+        },
+        {
+          "collection": "pickup",
+          "frequency": "6\u201310",
+          "orders": 1413,
+          "fraud": 464,
+          "valid_labels": 1413,
+          "fraud_rate": 0.3283793347487615
+        },
+        {
+          "collection": "delivery",
+          "frequency": "0",
+          "orders": 42852,
+          "fraud": 12938,
+          "valid_labels": 42852,
+          "fraud_rate": 0.3019228974143564
+        },
+        {
+          "collection": "delivery",
+          "frequency": "1",
+          "orders": 32840,
+          "fraud": 8591,
+          "valid_labels": 32840,
+          "fraud_rate": 0.26160170523751525
+        },
+        {
+          "collection": "delivery",
+          "frequency": "2\u20135",
+          "orders": 108274,
+          "fraud": 20163,
+          "valid_labels": 108274,
+          "fraud_rate": 0.18622199235273473
+        },
+        {
+          "collection": "pickup",
+          "frequency": "11+",
+          "orders": 7376,
+          "fraud": 1334,
+          "valid_labels": 7376,
+          "fraud_rate": 0.18085683297180044
+        }
+      ],
+      "table_sha256": "e0243a07893ea24b7c8b5dec37611acdc8b316fb66406d72e3cb4ac1ac1fb89c",
+      "chart_sha256": "f36f757b78ad889800d0e2a25d097afb156812a0634175e8119d22c20ad214c7"
+    }
+  ]
+}

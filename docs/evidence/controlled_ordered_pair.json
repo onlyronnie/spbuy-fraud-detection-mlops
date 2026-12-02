@@ -1,0 +1,313 @@
+{
+  "dataset": "base+practice_perf_n969872_447e327604d7",
+  "snapshot_sha256": "42483b9d192d05f71b80cd07162fa4893399bdb8b97ba47d39e18952d95b5965",
+  "reference": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "seed": 42,
+  "frames": {
+    "train": {
+      "rows": 685486,
+      "ordered_hash": "349238ea24e98bfaf0a8c05922cffa442d0d8bbc76b5a6ebae0bf7f7169b260a",
+      "labels": "5e28d47fccb67a86c12009a36c0b922cd4c67e1a81fe363c2b7a7402ba9dca3d",
+      "dtypes": {
+        "country_code": "string",
+        "order_id": "string",
+        "customer_id": "string",
+        "order_batch_id": "str",
+        "snapshot_batch_id": "str",
+        "payment_method": "str",
+        "collect_type": "str",
+        "order_value": "float64",
+        "num_items_ordered": "float64",
+        "order_date": "object",
+        "is_fraud": "int64"
+      },
+      "nulls": {
+        "country_code": 0,
+        "order_id": 0,
+        "customer_id": 0,
+        "order_batch_id": 0,
+        "snapshot_batch_id": 0,
+        "payment_method": 0,
+        "collect_type": 0,
+        "order_value": 0,
+        "num_items_ordered": 1,
+        "order_date": 0,
+        "is_fraud": 0
+      }
+    },
+    "selection": {
+      "rows": 142034,
+      "ordered_hash": "2a2b0ef3c1a837e166936276b125cb910353192d76f8e018c1bbba8d8f81f15c",
+      "labels": "5fb0c2c53ee4f6a2cf9c8384734b66a7f27e89d7b6a044137c6915cad8331ed4",
+      "dtypes": {
+        "country_code": "string",
+        "order_id": "string",
+        "customer_id": "string",
+        "order_batch_id": "str",
+        "snapshot_batch_id": "str",
+        "payment_method": "str",
+        "collect_type": "str",
+        "order_value": "float64",
+        "num_items_ordered": "float64",
+        "order_date": "object",
+        "is_fraud": "int64"
+      },
+      "nulls": {
+        "country_code": 0,
+        "order_id": 0,
+        "customer_id": 0,
+        "order_batch_id": 0,
+        "snapshot_batch_id": 0,
+        "payment_method": 0,
+        "collect_type": 0,
+        "order_value": 0,
+        "num_items_ordered": 1,
+        "order_date": 0,
+        "is_fraud": 0
+      }
+    }
+  },
+  "folds": {
+    "titus-v2": {
+      "group_encoding": "2704e7c5bb2f575e67fbf6fc4d9742b5e593e60acf23c0261ff12dddfd16749c",
+      "fold_membership": "013033b209e0a230df0d64ad5b42e5a363620a8c982008c2549609ecb3c3a77a"
+    },
+    "shajesh-v2": {
+      "group_encoding": "39cf3a1d249acd51564304d1a61beb539439505908f4761ec1ecac5169a180c3",
+      "fold_membership": "f72b188e10020f06eb4f6740589376c3a1954e4b8539b27c2d057a28a873a441"
+    }
+  },
+  "runs": [
+    {
+      "inner_requested": 1,
+      "wall": 191.66137170000002,
+      "memory": {
+        "system_total_bytes": 34053414912,
+        "sampled_tree_rss_max_bytes": 2706608128,
+        "sampled_tree_private_max_bytes": 7423447040,
+        "sampled_available_min_bytes": 6445543424
+      },
+      "execution": {
+        "requested_workers": 2,
+        "workers": 2,
+        "available_cpus": 28,
+        "native_threads": 7,
+        "native_thread_policy": "override",
+        "start_method": "spawn",
+        "input_serialization_seconds": 0.755358,
+        "input_serialized_bytes": 121470627,
+        "dispatch_order": [
+          "titus-v2",
+          "shajesh-v2"
+        ],
+        "parent_memory_after_tasks": {
+          "rss_bytes": 1081741312,
+          "peak_working_set_bytes": 1468047360,
+          "private_commit_bytes": 2603753472
+        }
+      }
+    },
+    {
+      "inner_requested": 2,
+      "wall": 200.7203079000028,
+      "memory": {
+        "system_total_bytes": 34053414912,
+        "sampled_tree_rss_max_bytes": 2707296256,
+        "sampled_tree_private_max_bytes": 7324647424,
+        "sampled_available_min_bytes": 6036688896
+      },
+      "execution": {
+        "requested_workers": 2,
+        "workers": 2,
+        "available_cpus": 28,
+        "native_threads": 7,
+        "native_thread_policy": "override",
+        "start_method": "spawn",
+        "input_serialization_seconds": 0.538574,
+        "input_serialized_bytes": 121470627,
+        "dispatch_order": [
+          "titus-v2",
+          "shajesh-v2"
+        ],
+        "parent_memory_after_tasks": {
+          "rss_bytes": 1080770560,
+          "peak_working_set_bytes": 1468047360,
+          "private_commit_bytes": 2603724800
+        }
+      }
+    },
+    {
+      "inner_requested": 2,
+      "wall": 124.21650470000168,
+      "memory": {
+        "system_total_bytes": 34053414912,
+        "sampled_tree_rss_max_bytes": 2996436992,
+        "sampled_tree_private_max_bytes": 8299511808,
+        "sampled_available_min_bytes": 6237782016
+      },
+      "execution": {
+        "requested_workers": 2,
+        "workers": 2,
+        "available_cpus": 28,
+        "native_threads": 7,
+        "native_thread_policy": "override",
+        "start_method": "spawn",
+        "input_serialization_seconds": 0.624059,
+        "input_serialized_bytes": 121470627,
+        "dispatch_order": [
+          "titus-v2",
+          "shajesh-v2"
+        ],
+        "parent_memory_after_tasks": {
+          "rss_bytes": 492957696,
+          "peak_working_set_bytes": 583446528,
+          "private_commit_bytes": 2014855168
+        }
+      },
+      "directory": "inner-2-retry"
+    }
+  ],
+  "source_revision": "25993e073f97e4551899a3b81aee3e893056587b",
+  "scope": "Two completed full tasks per run with CV and final fits, same ordered snapshot, no DB or MLflow writes",
+  "snapshot_index": {
+    "train": "fresh RangeIndex after sort on (country_code, order_id)",
+    "selection": "frozen resolver order and index"
+  },
+  "models": {
+    "titus-v2": {
+      "model_version": "titus-mlp-ensemble-v2",
+      "entrypoint": "src.ml.models.titus_v2:train",
+      "seconds": [
+        188.29476,
+        197.779718,
+        121.136117
+      ],
+      "reservations": [
+        {
+          "requested_inner_workers": 1,
+          "effective_inner_workers": 1,
+          "parent_native_threads": 1,
+          "child_native_threads": 0,
+          "reserved_cpu_threads": 1,
+          "slot_cpu_threads": 7,
+          "available_memory_bytes": 8010674176,
+          "outer_memory_allowance_bytes": 4294967296,
+          "host_headroom_bytes": 2147483648,
+          "reserved_child_memory_bytes": 0,
+          "limited_by_cpu": false,
+          "limited_by_memory": false
+        },
+        {
+          "requested_inner_workers": 2,
+          "effective_inner_workers": 1,
+          "parent_native_threads": 1,
+          "child_native_threads": 0,
+          "reserved_cpu_threads": 1,
+          "slot_cpu_threads": 7,
+          "available_memory_bytes": 7944228864,
+          "outer_memory_allowance_bytes": 4294967296,
+          "host_headroom_bytes": 2147483648,
+          "reserved_child_memory_bytes": 0,
+          "limited_by_cpu": false,
+          "limited_by_memory": true
+        },
+        {
+          "requested_inner_workers": 2,
+          "effective_inner_workers": 2,
+          "parent_native_threads": 1,
+          "child_native_threads": 1,
+          "reserved_cpu_threads": 3,
+          "slot_cpu_threads": 7,
+          "available_memory_bytes": 8978444288,
+          "outer_memory_allowance_bytes": 4294967296,
+          "host_headroom_bytes": 2147483648,
+          "reserved_child_memory_bytes": 2147483648,
+          "limited_by_cpu": false,
+          "limited_by_memory": false
+        }
+      ],
+      "artifact_hashes": [
+        "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a",
+        "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a",
+        "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a"
+      ],
+      "verified_reload_and_own_threshold": true,
+      "selection_metric_absolute_deltas": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.0,
+        "flagged_rate": 0.0,
+        "true_negatives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 0
+      },
+      "threshold_absolute_delta": 0.0,
+      "probe_max_absolute_score_delta": 0.0,
+      "exact_counts_equal": true,
+      "six_synthetic_probe_flags_equal": true,
+      "absolute_tolerance": 1e-09,
+      "fallback_hash_matches_control": true,
+      "passed": true
+    },
+    "shajesh-v2": {
+      "model_version": "shajesh-forest-v2",
+      "entrypoint": "src.ml.models.shajesh_v2:train",
+      "seconds": [
+        55.240435,
+        50.625085,
+        47.056463
+      ],
+      "reservations": [
+        null,
+        null,
+        null
+      ],
+      "artifact_hashes": [
+        "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e",
+        "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e",
+        "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e"
+      ],
+      "verified_reload_and_own_threshold": true,
+      "selection_metric_absolute_deltas": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_negatives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 0
+      },
+      "threshold_absolute_delta": 0.0,
+      "probe_max_absolute_score_delta": 0.0,
+      "exact_counts_equal": true,
+      "six_synthetic_probe_flags_equal": true,
+      "absolute_tolerance": 1e-09,
+      "fallback_hash_matches_control": true,
+      "passed": true
+    }
+  },
+  "reversed_order_diagnostic": {
+    "ordered_content_equal": false,
+    "complete_key_value_content_equal_after_inverse_permutation": true,
+    "dtypes_nulls_label_alignment_preserved": true,
+    "changed_fold_rows": {
+      "titus-v2": 549449,
+      "shajesh-v2": 0
+    },
+    "changed_group_codes": {
+      "titus-v2": 685485,
+      "shajesh-v2": 0
+    },
+    "fold_sha256_after_alignment": {
+      "titus-v2": "cae7f89e34377ffdf417a0b53284283a3df569afe26a353c117b58cf775bbdb3",
+      "shajesh-v2": "f72b188e10020f06eb4f6740589376c3a1954e4b8539b27c2d057a28a873a441"
+    }
+  },
+  "aborted_retry_available_bytes": 8991215616,
+  "sample_interval_seconds": 0.2,
+  "cv_folds": 5,
+  "manifest_sha256": "584b905bb8495fc9f028c01ef6d0ea6a93351f80a11c7692d1beb035a696a82f",
+  "config_sha256": "04f0790d2469aa832d23203b9583dbd4d3bd300aa221447c39344f8baabb08db"
+}

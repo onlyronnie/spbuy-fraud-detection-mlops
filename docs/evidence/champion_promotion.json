@@ -1,0 +1,110 @@
+{
+  "dry_run": false,
+  "alias": "champion",
+  "name": "spbuy-fraud-elan-hgb",
+  "version": "1",
+  "run_id": "49774918321f4ccaac14f2dd34d555bd",
+  "model_uri": "models:/spbuy-fraud-elan-hgb@champion",
+  "version_uri": "models:/spbuy-fraud-elan-hgb/1",
+  "decision": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/29#issuecomment-7257102933",
+  "previous_champion": null,
+  "retired": [],
+  "rollback": null,
+  "probe_flags": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "checks": [
+    {
+      "check": "version exists and is READY",
+      "ok": true,
+      "detail": "status READY"
+    },
+    {
+      "check": "version comes from the approved run",
+      "ok": true,
+      "detail": "registry run 49774918321f4ccaac14f2dd34d555bd"
+    },
+    {
+      "check": "probe contains at least one row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "one flag per probe row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "flags match the owner's evidence (threshold applied in predict)",
+      "ok": true,
+      "detail": "got [0, 0, 1, 1, 1, 1]"
+    },
+    {
+      "check": "@champion resolves to the chosen version",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "@champion resolves to the approved run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "one flag per probe row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "loads by alias and by version with identical flags",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "promoted_at": "2026-11-29T22:36:31+08:00",
+  "approvals": {
+    "Titus": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/29#issuecomment-7257250315",
+    "Veron": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/29#issuecomment-7257322857",
+    "Shajesh": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/29#issuecomment-7257405554"
+  },
+  "fresh_process_readback": {
+    "mlflow_version": "3.18.0",
+    "uri": "models:/spbuy-fraud-elan-hgb@champion",
+    "version": "1",
+    "run_id": "49774918321f4ccaac14f2dd34d555bd",
+    "champion_holders": {
+      "spbuy-fraud-elan-hgb": "1"
+    },
+    "probe_flags": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "independent_teammate_retrieval": {
+    "reviewer": "shajeshmogan",
+    "receipt_url": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/pull/376#issuecomment-7257564190",
+    "status": "pass",
+    "python_version": "3.13.3",
+    "mlflow_version": "3.18.0",
+    "uri": "models:/spbuy-fraud-elan-hgb@champion",
+    "resolved_version": "1",
+    "resolved_run_id": "49774918321f4ccaac14f2dd34d555bd",
+    "probe_flags": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "warning": "Model saved in Python 3.14.6; alias retrieval and predictions passed on Python 3.13.3."
+  }
+}

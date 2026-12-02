@@ -1,0 +1,40 @@
+{
+  "status": "accepted_by_reported_team_decision",
+  "algorithm": "customer-sha256-v1",
+  "seed": 42,
+  "source_sha256": {
+    "customers": "501c06997d496e127d3e1b2c28d34b47dfe0dcf124f90abf83de60867f557c7e",
+    "orders": "934d9143861feac2c00aaa9bf782418e52959d13cfa7fd47b67ebf79f10e67f8",
+    "labels": "cde4cc62977ba48f4402a8bac756518fceb5e899cdbeb420a773936d376d5ce4"
+  },
+  "dataset_version": "0403e312184d0caa4839e60c9d7481f30700811bc59ac8229d07606f04bad14e",
+  "reference_sha256": "4192f291d2d213034078a2bdc21af816647a039bec1fb1d4b1099668ba52c879",
+  "rows": 949872,
+  "customers": 622097,
+  "split_rows": {
+    "base_train_v1": 665486,
+    "base_final_test_v1": 142352,
+    "base_selection_val_v1": 142034
+  },
+  "split_customers": {
+    "base_train_v1": 435444,
+    "base_final_test_v1": 93429,
+    "base_selection_val_v1": 93224
+  },
+  "nonfinal_class_counts": {
+    "base_train_v1": {
+      "0": 592430,
+      "1": 73056
+    },
+    "base_selection_val_v1": {
+      "0": 126237,
+      "1": 15797
+    }
+  },
+  "files": {
+    "candidate_base_train_v1.csv": "aeefa9c8904eff8e057de1d679ec924666119101c58f1f08eaf8e10f05540b26",
+    "candidate_base_selection_val_v1.csv": "5b28ca32ba1f547c6f7b666223bd2200b6ca2ef528cb882d9dbae6c33b1fc4c3",
+    "candidate_base_final_test_v1.csv": "84956cf26d3bb8424097251af7727fd4b6cd944f88636e713055d2193809be89"
+  },
+  "decision_record": "https://github.com/onlyronnie/ST1519-CA1-SPBuy/issues/157#issuecomment-7153037202"
+}

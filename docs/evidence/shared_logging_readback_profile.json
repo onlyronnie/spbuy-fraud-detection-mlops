@@ -1,0 +1,96 @@
+{
+  "source_revision": "25993e073f97e4551899a3b81aee3e893056587b",
+  "client": "MLflow 3.18.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "http_timeout_seconds": 12,
+  "artifact_timeout_seconds": 20,
+  "http_retries": 0,
+  "shared_writes": false,
+  "comparison": "one serial readback pass then one overlapping readback pass, same runs, fresh Python process per pass",
+  "serial": [
+    {
+      "task_id": "titus-v2",
+      "status": "success",
+      "run_id": "bf560b566c6e4b8f9433b4dfc21677ec",
+      "model_uri": "models:/m-c8343cc9a7ea49a99e690248158beab9",
+      "experiment_id": "8",
+      "phase_seconds": {
+        "run_readback": 0.26599569999962114,
+        "original_download_and_hash": 2.3175816999937524,
+        "linked_model_lookup": 0.2584315999993123,
+        "linked_model_download_and_load": 6.386595000003581
+      },
+      "artifact_sha256": "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a",
+      "metrics_verified": true,
+      "identity_verified": true,
+      "original_artifact_verified": true,
+      "logged_model_load_verified": true,
+      "registered_model": null,
+      "champion_promoted": false
+    },
+    {
+      "task_id": "shajesh-v2",
+      "status": "success",
+      "run_id": "c0356be8108d495b83f87167135f1a26",
+      "model_uri": "models:/m-e1ebb92b0ba2427f8722a70afb1bf7a8",
+      "experiment_id": "8",
+      "phase_seconds": {
+        "run_readback": 0.27469270000437973,
+        "original_download_and_hash": 16.072410200002196,
+        "linked_model_lookup": 0.2587141000039992,
+        "linked_model_download_and_load": 6.016756600001827
+      },
+      "artifact_sha256": "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e",
+      "metrics_verified": true,
+      "identity_verified": true,
+      "original_artifact_verified": true,
+      "logged_model_load_verified": true,
+      "registered_model": null,
+      "champion_promoted": false
+    }
+  ],
+  "overlap": [
+    {
+      "task_id": "titus-v2",
+      "status": "success",
+      "run_id": "bf560b566c6e4b8f9433b4dfc21677ec",
+      "model_uri": "models:/m-c8343cc9a7ea49a99e690248158beab9",
+      "experiment_id": "8",
+      "phase_seconds": {
+        "run_readback": 0.2712487000026158,
+        "linked_model_lookup": 0.2678569999989122,
+        "linked_model_download_and_load": 6.370176700002048,
+        "original_download_and_hash": 2.870979899998929,
+        "concurrent_artifact_readback_wall": 6.638793199999782
+      },
+      "artifact_sha256": "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a",
+      "metrics_verified": true,
+      "identity_verified": true,
+      "original_artifact_verified": true,
+      "logged_model_load_verified": true,
+      "registered_model": null,
+      "champion_promoted": false
+    },
+    {
+      "task_id": "shajesh-v2",
+      "status": "success",
+      "run_id": "c0356be8108d495b83f87167135f1a26",
+      "model_uri": "models:/m-e1ebb92b0ba2427f8722a70afb1bf7a8",
+      "experiment_id": "8",
+      "phase_seconds": {
+        "run_readback": 0.27276359999814304,
+        "linked_model_lookup": 0.2693215000035707,
+        "linked_model_download_and_load": 6.3606935999996495,
+        "original_download_and_hash": 23.448169000002963,
+        "concurrent_artifact_readback_wall": 23.449250099998608
+      },
+      "artifact_sha256": "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e",
+      "metrics_verified": true,
+      "identity_verified": true,
+      "original_artifact_verified": true,
+      "logged_model_load_verified": true,
+      "registered_model": null,
+      "champion_promoted": false
+    }
+  ]
+}

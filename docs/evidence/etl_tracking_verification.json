@@ -1,0 +1,71 @@
+{
+  "observed_at_utc": "2026-11-25T09:45:30.005899+00:00",
+  "scope": "explicit synthetic infrastructure test; not graded model execution or ETL rehearsal",
+  "tracking_uri": "http://spbuy-mlflow-env-1.eba-qfme5d22.us-east-1.elasticbeanstalk.com",
+  "client_version": "3.18.0",
+  "execution_id": "tracking-check-20261125T094419Z-502616a2",
+  "training_demo_status": "failure",
+  "forced_failure_retained": true,
+  "successful_tasks_logged": 2,
+  "execution_filter_verified": true,
+  "serial_retry_same_run_id": "a39e810e238743e6b0300ec4afef2db7",
+  "no_duplicate_on_serial_retry": true,
+  "clean_process_predictions": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "aws_credentials_used": false,
+  "registry_changes": false,
+  "receipts": [
+    {
+      "status": "success",
+      "run_id": "a39e810e238743e6b0300ec4afef2db7",
+      "model_uri": "models:/m-3d0c15f6d553469aace2a5826e0c1a7a",
+      "experiment_id": "5",
+      "artifact_sha256": "1b1b1a79c3972f99970024f7ebdf9b3382d07e5bc71ca6e541ec0acb793b31e3",
+      "metrics_verified": true,
+      "identity_verified": true,
+      "original_artifact_verified": true,
+      "logged_model_load_verified": true,
+      "registered_model": null,
+      "champion_promoted": false,
+      "reused_existing_run": false
+    },
+    {
+      "status": "success",
+      "run_id": "b937db2c0f364282af73863c5e9faeb9",
+      "model_uri": "models:/m-c5b3b2e5a2fb4f138c55666f30543bf2",
+      "experiment_id": "5",
+      "artifact_sha256": "1b1b1a79c3972f99970024f7ebdf9b3382d07e5bc71ca6e541ec0acb793b31e3",
+      "metrics_verified": true,
+      "identity_verified": true,
+      "original_artifact_verified": true,
+      "logged_model_load_verified": true,
+      "registered_model": null,
+      "champion_promoted": false,
+      "reused_existing_run": false
+    }
+  ],
+  "failed_attempts": [
+    {
+      "run_id": "053cc10229814aaab37d56394aebbcf8",
+      "status": "FAILED",
+      "reason": "Windows cp1252 console failed on SDK emoji URL output before termination; retained after diagnosis"
+    }
+  ],
+  "analytics_rds_writes_performed": false
+}

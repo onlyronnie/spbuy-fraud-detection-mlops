@@ -1,0 +1,2 @@
+deploy/mlflow/entrypoint.sh text eol=lf
+deploy/mlflow/.platform/** text eol=lf

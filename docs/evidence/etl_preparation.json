@@ -1,0 +1,264 @@
+{
+  "date": "2026-11-25",
+  "scope": "real components; localhost permitted fixtures; prepare-only; no RDS or MLflow writes",
+  "python": "3.13.3",
+  "main_commit": "eb821d1005a83957ced2f7d711f5ee545612e073",
+  "pbi29_30_dependency_commit": "d5110195473c2a889b84222dde35807864af8727",
+  "runs": [
+    {
+      "batch_id": "practice_valid",
+      "status": "prepared",
+      "seconds": 0.355174,
+      "data_committed": false,
+      "stages": [
+        {
+          "stage": "download",
+          "status": "success",
+          "detail": {
+            "files": {
+              "customers": {
+                "rows": 190,
+                "bytes": 11080,
+                "sha256": "936e2e40c660020b40f09798c89eadb3ddc71857a83bc0bd537e791d250b6f2b"
+              },
+              "orders": {
+                "rows": 200,
+                "bytes": 13555,
+                "sha256": "577c716e38fd881d7fdc394317eeb2ea8188f7bc1bfbe39785e3e91ae5c9f291"
+              },
+              "labels": {
+                "rows": 200,
+                "bytes": 5644,
+                "sha256": "ad659bc86c4737141204a4bba7114b100455e53c6691fc39f847da313d0325b1"
+              }
+            }
+          },
+          "seconds": 0.058008
+        },
+        {
+          "stage": "validate",
+          "status": "success",
+          "detail": {
+            "batch_id": "practice_valid",
+            "status": "pass_with_flags",
+            "stop_reason": null,
+            "checks": {
+              "fatal": 0,
+              "reject_rows": 0,
+              "flag": 2,
+              "pass": 75
+            }
+          },
+          "seconds": 0.100986
+        },
+        {
+          "stage": "clean",
+          "status": "success",
+          "detail": {
+            "counts": [
+              {
+                "batch_id": "practice_valid",
+                "file": "customers",
+                "input": 190,
+                "rejected": 0,
+                "dropped": 0,
+                "retained": 190,
+                "corrected": 0,
+                "unchanged": 190,
+                "flagged": 0
+              },
+              {
+                "batch_id": "practice_valid",
+                "file": "orders",
+                "input": 200,
+                "rejected": 0,
+                "dropped": 0,
+                "retained": 200,
+                "corrected": 199,
+                "unchanged": 1,
+                "flagged": 25
+              },
+              {
+                "batch_id": "practice_valid",
+                "file": "labels",
+                "input": 200,
+                "rejected": 0,
+                "dropped": 0,
+                "retained": 200,
+                "corrected": 0,
+                "unchanged": 200,
+                "flagged": 0
+              }
+            ]
+          },
+          "seconds": 0.144744
+        },
+        {
+          "stage": "join",
+          "status": "success",
+          "detail": {
+            "rows": 200,
+            "fingerprint": "f29ed61a5454",
+            "counts": [
+              {
+                "batch_id": "practice_valid",
+                "check": "orders_in",
+                "rows": 200
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "labels_in",
+                "rows": 200
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "customers_in",
+                "rows": 190
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "orders_without_labels",
+                "rows": 0
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "labels_without_orders",
+                "rows": 0
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "labels_without_customers",
+                "rows": 0
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "order_label_matches",
+                "rows": 200
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "labelled_orders_without_customer",
+                "rows": 0
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "labelled_orders_out",
+                "rows": 200
+              },
+              {
+                "batch_id": "practice_valid",
+                "check": "fraud_orders_out",
+                "rows": 20
+              }
+            ]
+          },
+          "seconds": 0.042987
+        },
+        {
+          "stage": "load",
+          "status": "skipped",
+          "reason": "PREPARE_ONLY",
+          "seconds": 0.0
+        },
+        {
+          "stage": "cumulative",
+          "status": "skipped",
+          "reason": "PREPARE_ONLY",
+          "seconds": 0.0
+        },
+        {
+          "stage": "training",
+          "status": "skipped",
+          "reason": "PREPARE_ONLY",
+          "seconds": 0.0
+        },
+        {
+          "stage": "logging",
+          "status": "skipped",
+          "reason": "PREPARE_ONLY",
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "batch_id": "practice_missing_column",
+      "status": "failure",
+      "seconds": 0.026359,
+      "data_committed": false,
+      "stages": [
+        {
+          "stage": "download",
+          "status": "success",
+          "detail": {
+            "files": {
+              "customers": {
+                "rows": 19,
+                "bytes": 1294,
+                "sha256": "f0affbb1810f59715857dd2dee681df921568efdc9517869b0040e4b7df3163e"
+              },
+              "orders": {
+                "rows": 20,
+                "bytes": 1106,
+                "sha256": "3b5b84ab2588c7cf7dd1d71c29d835444e33742d552f784ab3ebe6a705e5ea0c"
+              },
+              "labels": {
+                "rows": 20,
+                "bytes": 606,
+                "sha256": "bc28cf0f4bd601af074b39ea63721f443cf6529445ebcec49e677416ef428fef"
+              }
+            }
+          },
+          "seconds": 0.016022
+        },
+        {
+          "stage": "validate",
+          "status": "failure",
+          "error": {
+            "code": "VALIDATE_FAILED",
+            "type": "ValueError"
+          },
+          "seconds": 0.006993
+        },
+        {
+          "stage": "clean",
+          "status": "skipped",
+          "reason": "UPSTREAM_FAILED",
+          "seconds": 0.0
+        },
+        {
+          "stage": "join",
+          "status": "skipped",
+          "reason": "UPSTREAM_FAILED",
+          "seconds": 0.0
+        },
+        {
+          "stage": "load",
+          "status": "skipped",
+          "reason": "UPSTREAM_FAILED",
+          "seconds": 0.0
+        },
+        {
+          "stage": "cumulative",
+          "status": "skipped",
+          "reason": "UPSTREAM_FAILED",
+          "seconds": 0.0
+        },
+        {
+          "stage": "training",
+          "status": "skipped",
+          "reason": "UPSTREAM_FAILED",
+          "seconds": 0.0
+        },
+        {
+          "stage": "logging",
+          "status": "skipped",
+          "reason": "UPSTREAM_FAILED",
+          "seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "full_etl_rehearsal": false,
+  "all_manifest_models_trained": false,
+  "restart_recovery_verified": false
+}

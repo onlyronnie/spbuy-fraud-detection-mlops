@@ -1,0 +1,224 @@
+{
+  "identity": "base+practice_perf_n969872_447e327604d7",
+  "prior_standard_seconds": 237.154,
+  "standard_attempt_mysql_3024_at_statement_limit_ms": 60000,
+  "standard_success_statement_limit_ms": 360000,
+  "cross_driver_comparison": "exact canonical key sorted frames including values and dtypes",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.3",
+    "pandas": "3.1.1",
+    "pymysql": "1.2.4",
+    "mysql_connector": "26.10.0",
+    "cpus": 28,
+    "ram_bytes": 34053414912
+  },
+  "reads": [
+    {
+      "profile": "compressed",
+      "version": "base+practice_perf_n969872_447e327604d7",
+      "counts": {
+        "rows": 969872,
+        "fraud": 106770,
+        "batches": {
+          "base": {
+            "rows": 949872,
+            "fraud": 104422
+          },
+          "practice_perf": {
+            "rows": 20000,
+            "fraud": 2348
+          }
+        }
+      },
+      "partition": {
+        "cumulative_rows": 969872,
+        "training_rows": 685486,
+        "selection_rows": 142034,
+        "excluded_from_fitting": 284386,
+        "first_seen_customer_orders_in_training": 20000,
+        "new_validation_group_orders_not_scored": 0,
+        "final_test_reference_opened": false
+      },
+      "seconds": {
+        "connect": 1.485372,
+        "driver_execute": 21.258191,
+        "driver_fetch_and_decode": 0.134957,
+        "dataframe_construction_and_connection_return": 6.058364,
+        "validation": 0.22152,
+        "canonical_version": 2.24804,
+        "total": 31.406444,
+        "partition": 14.091486
+      },
+      "rss_bytes": 1038045184,
+      "peak_working_set_bytes": 1341022208,
+      "available_ram_bytes": 7417704448
+    },
+    {
+      "profile": "compressed",
+      "version": "base+practice_perf_n969872_447e327604d7",
+      "counts": {
+        "rows": 969872,
+        "fraud": 106770,
+        "batches": {
+          "base": {
+            "rows": 949872,
+            "fraud": 104422
+          },
+          "practice_perf": {
+            "rows": 20000,
+            "fraud": 2348
+          }
+        }
+      },
+      "partition": {
+        "cumulative_rows": 969872,
+        "training_rows": 685486,
+        "selection_rows": 142034,
+        "excluded_from_fitting": 284386,
+        "first_seen_customer_orders_in_training": 20000,
+        "new_validation_group_orders_not_scored": 0,
+        "final_test_reference_opened": false
+      },
+      "seconds": {
+        "connect": 1.441022,
+        "driver_execute": 23.154962,
+        "driver_fetch_and_decode": 0.132223,
+        "dataframe_construction_and_connection_return": 5.051547,
+        "validation": 0.156135,
+        "canonical_version": 1.813614,
+        "total": 31.749502,
+        "partition": 12.48464
+      },
+      "rss_bytes": 1039613952,
+      "peak_working_set_bytes": 1342263296,
+      "available_ram_bytes": 7864999936
+    },
+    {
+      "profile": "compressed",
+      "version": "base+practice_perf_n969872_447e327604d7",
+      "counts": {
+        "rows": 969872,
+        "fraud": 106770,
+        "batches": {
+          "base": {
+            "rows": 949872,
+            "fraud": 104422
+          },
+          "practice_perf": {
+            "rows": 20000,
+            "fraud": 2348
+          }
+        }
+      },
+      "partition": {
+        "cumulative_rows": 969872,
+        "training_rows": 685486,
+        "selection_rows": 142034,
+        "excluded_from_fitting": 284386,
+        "first_seen_customer_orders_in_training": 20000,
+        "new_validation_group_orders_not_scored": 0,
+        "final_test_reference_opened": false
+      },
+      "seconds": {
+        "connect": 1.559323,
+        "driver_execute": 29.790711,
+        "driver_fetch_and_decode": 0.123774,
+        "dataframe_construction_and_connection_return": 4.324532,
+        "validation": 0.150588,
+        "canonical_version": 1.533461,
+        "total": 37.482389,
+        "partition": 10.602375
+      },
+      "rss_bytes": 1221275648,
+      "peak_working_set_bytes": 1511124992,
+      "available_ram_bytes": 6992445440
+    },
+    {
+      "profile": "standard",
+      "version": "base+practice_perf_n969872_447e327604d7",
+      "counts": {
+        "rows": 969872,
+        "fraud": 106770,
+        "batches": {
+          "base": {
+            "rows": 949872,
+            "fraud": 104422
+          },
+          "practice_perf": {
+            "rows": 20000,
+            "fraud": 2348
+          }
+        }
+      },
+      "partition": {
+        "cumulative_rows": 969872,
+        "training_rows": 685486,
+        "selection_rows": 142034,
+        "excluded_from_fitting": 284386,
+        "first_seen_customer_orders_in_training": 20000,
+        "new_validation_group_orders_not_scored": 0,
+        "final_test_reference_opened": false
+      },
+      "seconds": {
+        "connect": 2.036283,
+        "driver_execute": 20.808875,
+        "driver_fetch_and_decode": 0.132172,
+        "dataframe_construction_and_connection_return": 4.755299,
+        "validation": 0.169692,
+        "canonical_version": 1.695212,
+        "total": 29.597533,
+        "partition": 11.233033
+      },
+      "rss_bytes": 1226493952,
+      "peak_working_set_bytes": 1515106304,
+      "available_ram_bytes": 6720438272
+    }
+  ],
+  "resolver_comparison": {
+    "version": "base+practice_perf_n969872_447e327604d7",
+    "compressed_phases": {
+      "connect": 0.257241,
+      "driver_execute": 59.831993,
+      "driver_fetch_and_decode": 0.122904,
+      "dataframe_construction_and_connection_return": 4.546164,
+      "validation": 0.169858,
+      "canonical_version": 1.707018,
+      "total": 66.635178
+    },
+    "partition_seconds": [
+      {
+        "implementation": "before",
+        "seconds": 12.834569
+      },
+      {
+        "implementation": "after",
+        "seconds": 10.230446
+      },
+      {
+        "implementation": "after",
+        "seconds": 10.537004
+      },
+      {
+        "implementation": "before",
+        "seconds": 12.768224
+      }
+    ],
+    "exact_frames_equal": true,
+    "partitions": {
+      "cumulative_rows": 969872,
+      "training_rows": 685486,
+      "selection_rows": 142034,
+      "excluded_from_fitting": 284386,
+      "first_seen_customer_orders_in_training": 20000,
+      "new_validation_group_orders_not_scored": 0,
+      "final_test_reference_opened": false
+    }
+  },
+  "explain_analyze": {
+    "wall_seconds": 16.966,
+    "root_elapsed_seconds": 15.191,
+    "rows": 969872,
+    "loops": 1
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "profile_revision": "5d6983078cd427af04167ae7d53e930f41f7d4e6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.3",
+  "sklearn": "1.9.1",
+  "scope": "two mandatory full-contract tasks from the fixed ordered cumulative snapshot; no RDS or MLflow calls",
+  "snapshot_sha256": "42483b9d192d05f71b80cd07162fa4893399bdb8b97ba47d39e18952d95b5965",
+  "dataset": "base+practice_perf_n969872_447e327604d7",
+  "frames": {
+    "train": {
+      "rows": 685486,
+      "ordered_hash": "349238ea24e98bfaf0a8c05922cffa442d0d8bbc76b5a6ebae0bf7f7169b260a",
+      "labels": "5e28d47fccb67a86c12009a36c0b922cd4c67e1a81fe363c2b7a7402ba9dca3d",
+      "dtypes": {
+        "country_code": "string",
+        "order_id": "string",
+        "customer_id": "string",
+        "order_batch_id": "str",
+        "snapshot_batch_id": "str",
+        "payment_method": "str",
+        "collect_type": "str",
+        "order_value": "float64",
+        "num_items_ordered": "float64",
+        "order_date": "object",
+        "is_fraud": "int64"
+      },
+      "nulls": {
+        "country_code": 0,
+        "order_id": 0,
+        "customer_id": 0,
+        "order_batch_id": 0,
+        "snapshot_batch_id": 0,
+        "payment_method": 0,
+        "collect_type": 0,
+        "order_value": 0,
+        "num_items_ordered": 1,
+        "order_date": 0,
+        "is_fraud": 0
+      }
+    },
+    "selection": {
+      "rows": 142034,
+      "ordered_hash": "2a2b0ef3c1a837e166936276b125cb910353192d76f8e018c1bbba8d8f81f15c",
+      "labels": "5fb0c2c53ee4f6a2cf9c8384734b66a7f27e89d7b6a044137c6915cad8331ed4",
+      "dtypes": {
+        "country_code": "string",
+        "order_id": "string",
+        "customer_id": "string",
+        "order_batch_id": "str",
+        "snapshot_batch_id": "str",
+        "payment_method": "str",
+        "collect_type": "str",
+        "order_value": "float64",
+        "num_items_ordered": "float64",
+        "order_date": "object",
+        "is_fraud": "int64"
+      },
+      "nulls": {
+        "country_code": 0,
+        "order_id": 0,
+        "customer_id": 0,
+        "order_batch_id": 0,
+        "snapshot_batch_id": 0,
+        "payment_method": 0,
+        "collect_type": 0,
+        "order_value": 0,
+        "num_items_ordered": 1,
+        "order_date": 0,
+        "is_fraud": 0
+      }
+    }
+  },
+  "folds": {
+    "titus-v2": {
+      "group_encoding": "2704e7c5bb2f575e67fbf6fc4d9742b5e593e60acf23c0261ff12dddfd16749c",
+      "fold_membership": "013033b209e0a230df0d64ad5b42e5a363620a8c982008c2549609ecb3c3a77a"
+    },
+    "shajesh-v2": {
+      "group_encoding": "39cf3a1d249acd51564304d1a61beb539439505908f4761ec1ecac5169a180c3",
+      "fold_membership": "f72b188e10020f06eb4f6740589376c3a1954e4b8539b27c2d057a28a873a441"
+    }
+  },
+  "baseline_runner_wall_seconds": 124.21650470000168,
+  "trial": {
+    "snapshot_sha256": "42483b9d192d05f71b80cd07162fa4893399bdb8b97ba47d39e18952d95b5965",
+    "preflight_available_bytes": 9935339520,
+    "projections": {
+      "3": {
+        "requested_inner_workers": 3,
+        "effective_inner_workers": 3,
+        "parent_native_threads": 1,
+        "child_native_threads": 1,
+        "reserved_cpu_threads": 4,
+        "slot_cpu_threads": 7,
+        "available_memory_bytes": 9935339520,
+        "outer_memory_allowance_bytes": 4294967296,
+        "host_headroom_bytes": 2147483648,
+        "reserved_child_memory_bytes": 3221225472,
+        "limited_by_cpu": false,
+        "limited_by_memory": false
+      },
+      "5": {
+        "requested_inner_workers": 5,
+        "effective_inner_workers": 3,
+        "parent_native_threads": 1,
+        "child_native_threads": 1,
+        "reserved_cpu_threads": 4,
+        "slot_cpu_threads": 7,
+        "available_memory_bytes": 9935339520,
+        "outer_memory_allowance_bytes": 4294967296,
+        "host_headroom_bytes": 2147483648,
+        "reserved_child_memory_bytes": 3221225472,
+        "limited_by_cpu": false,
+        "limited_by_memory": true
+      }
+    },
+    "runner_wall_seconds": 102.07234910000989,
+    "memory": {
+      "system_total_bytes": 34053414912,
+      "sampled_tree_rss_max_bytes": 3491770368,
+      "sampled_tree_private_max_bytes": 8778911744,
+      "sampled_available_min_bytes": 7060160512
+    },
+    "execution": {
+      "requested_workers": 2,
+      "workers": 2,
+      "available_cpus": 28,
+      "native_threads": 7,
+      "native_thread_policy": "override",
+      "start_method": "spawn",
+      "input_serialization_seconds": 0.613739,
+      "input_serialized_bytes": 121470627,
+      "dispatch_order": [
+        "titus-v2",
+        "shajesh-v2"
+      ],
+      "parent_memory_after_tasks": {
+        "rss_bytes": 493289472,
+        "peak_working_set_bytes": 583778304,
+        "private_commit_bytes": 2014932992
+      }
+    }
+  },
+  "tasks": [
+    {
+      "task": "titus-v2",
+      "baseline_seconds": 121.136117,
+      "trial_seconds": 98.904191,
+      "entrypoint": "src.ml.models.titus_v2:train",
+      "model_version": "titus-mlp-ensemble-v2",
+      "reservation": {
+        "requested_inner_workers": 3,
+        "effective_inner_workers": 3,
+        "parent_native_threads": 1,
+        "child_native_threads": 1,
+        "reserved_cpu_threads": 4,
+        "slot_cpu_threads": 7,
+        "available_memory_bytes": 9928015872,
+        "outer_memory_allowance_bytes": 4294967296,
+        "host_headroom_bytes": 2147483648,
+        "reserved_child_memory_bytes": 3221225472,
+        "limited_by_cpu": false,
+        "limited_by_memory": false
+      },
+      "worker": {
+        "pid": 1880,
+        "ready_seconds": 2.140644,
+        "input_read_seconds": 0.225354,
+        "after_input": {
+          "rss_bytes": 401633280,
+          "peak_working_set_bytes": 441905152,
+          "private_commit_bytes": 1913417728
+        },
+        "after_task": {
+          "rss_bytes": 462327808,
+          "peak_working_set_bytes": 1028960256,
+          "private_commit_bytes": 2014797824
+        },
+        "task_started_offset_seconds": 2.140838,
+        "task_finished_offset_seconds": 101.079673
+      },
+      "artifact_hashes": [
+        "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a",
+        "1fb051da2e673b358dcdef0eac01b89f83106bffeb80393c51ad3286a716bb0a"
+      ],
+      "selection_metric_absolute_deltas": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": 0.0,
+        "flagged_rate": 0.0,
+        "true_negatives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 0
+      },
+      "threshold_absolute_delta": 0.0,
+      "probe_score_max_absolute_delta": 0.0,
+      "exact_counts_equal": true,
+      "probe_flags_equal": true,
+      "artifact_reload_and_threshold_verified": true
+    },
+    {
+      "task": "shajesh-v2",
+      "baseline_seconds": 47.056463,
+      "trial_seconds": 49.03312,
+      "entrypoint": "src.ml.models.shajesh_v2:train",
+      "model_version": "shajesh-forest-v2",
+      "reservation": null,
+      "worker": {
+        "pid": 48704,
+        "ready_seconds": 2.142368,
+        "input_read_seconds": 0.226916,
+        "after_input": {
+          "rss_bytes": 400691200,
+          "peak_working_set_bytes": 440934400,
+          "private_commit_bytes": 1912512512
+        },
+        "after_task": {
+          "rss_bytes": 463826944,
+          "peak_working_set_bytes": 816906240,
+          "private_commit_bytes": 1982459904
+        },
+        "task_started_offset_seconds": 2.142525,
+        "task_finished_offset_seconds": 51.208712
+      },
+      "artifact_hashes": [
+        "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e",
+        "64e025ee8b823080f2afd9481178c2b5d7f68430008773a6aa809fe0d2bc915e"
+      ],
+      "selection_metric_absolute_deltas": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_negatives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 0
+      },
+      "threshold_absolute_delta": 0.0,
+      "probe_score_max_absolute_delta": 0.0,
+      "exact_counts_equal": true,
+      "probe_flags_equal": true,
+      "artifact_reload_and_threshold_verified": true
+    }
+  ],
+  "established_absolute_tolerance": 1e-09
+}

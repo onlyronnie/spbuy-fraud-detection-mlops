@@ -1,0 +1,17 @@
+Rows used: 949,872 of 949,872 (left out: missing values or flagged invalid numbers: 0)
+Refund requests 0: 76,368/648,825 = 11.8% fraud
+Refund requests 1: 11,041/149,261 = 7.4% fraud
+Refund requests 2-3: 7,518/91,016 = 8.3% fraud
+Refund requests 4+: 9,495/60,770 = 15.6% fraud
+Fraud rate is higher at '4+' than at '0' refunds in 9 of 13 payment methods (methods with >= 100 orders in both)
+Review rule: payment method x refund-frequency groups at >= 21.99% fraud (2x overall 10.99%), >= 100 orders, cap 30,000 orders
+Qualifying groups: 8 | in queue: 7 | left out by cap: 1
+Queue: 15,285 orders (1.6% of the 949,872 orders used) catch 5,069 fraud = 33.2% hit rate, 4.9% of the 104,422 fraud cases used
+  - jazzcash wallet / refunds 0: 52.29% (1,064/2,035)
+  - no payment / refunds 0: 38.07% (150/394)
+  - jazzcash wallet / refunds 4+: 37.60% (47/125)
+  - jazzcash wallet / refunds 2-3: 36.81% (53/144)
+  - antfinancial bkash / refunds 4+: 31.16% (1,160/3,723)
+  - jazzcash wallet / refunds 1: 30.73% (63/205)
+  - antfinancial bkash / refunds 0: 29.24% (2,532/8,659)
+  - LEFT OUT (cap): generic creditcard / refunds 0: 22.00% (9,601/43,648)
